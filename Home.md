@@ -7,6 +7,9 @@
 
 -[Roll Templates which are used in 5eOGL Roll20 Character Sheet](https://wiki.roll20.net/D%26D_5e_OGL_Roll_Templates)
 
+## 5eShaped Character Sheet
+[Documentation & Wiki](https://bitbucket.org/mlenser/5eshaped/wiki/Home)
+
 
 === Conditional Statements (Math Only) ===
 Using the multiplicative properties of 0(absorption) and 1(identity) you can write conditional statements for integer values(and to some extent floating point values too)
