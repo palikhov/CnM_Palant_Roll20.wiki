@@ -10,9 +10,7 @@
 ## 5eShaped Character Sheet
 [Documentation & Wiki](https://bitbucket.org/mlenser/5eshaped/wiki/Home)
 
-
-=== Conditional Statements (Math Only) ===
-Using the multiplicative properties of 0(absorption) and 1(identity) you can write conditional statements for integer values(and to some extent floating point values too)
+##  Conditional Statements (Math Only) Using the multiplicative properties of 0(absorption) and 1(identity) you can write conditional statements for integer values(and to some extent floating point values too)
 
 An example of this is the formula "if x greater than or equal to A, then T; else F," where T and F are some values.
 If x or A are dice rolls, surround them with [[]] inside these formulas.
