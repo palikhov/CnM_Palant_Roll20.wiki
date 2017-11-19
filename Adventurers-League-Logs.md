@@ -1,1 +1,0 @@
-Adventurers League Logs 
