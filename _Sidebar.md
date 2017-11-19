@@ -5,3 +5,9 @@
 #### [Скрипты](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts)
 ***
 
+[teds](<iframe src="https://discordapp.com/widget?id=264835347739836423&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>)
+
+
+![](<iframe src="https://discordapp.com/widget?id=264835347739836423&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>)
+
+<iframe src="https://discordapp.com/widget?id=264835347739836423&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
