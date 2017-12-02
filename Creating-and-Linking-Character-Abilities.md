@@ -1,27 +1,20 @@
-[TOC]
+# Введение
 
 
-# Introduction
+# Полезные формулы
 
-This section is meant to go over common class based abilities/traits/spells/etc and how to best set them up on the sheet and for some how to link them. For example, you may want the barbarians rage damage to simply add to the attack or maybe you want the battlemaster fighter to have the maneuvers listed in the attack macro output with clickable buttons to preform that maneuver.
+### Формула для кантрипов (заговоров)
 
+Кантрипы, урон которых увеличивается в зависимости от уровня персонажа
 
-# Useful Formulas
-
-### Cantrip Formula 
-Cantrips that scale based on level increase in damage as you level. 
-
-The formula used is (for manually added cantrips)
+Использумая формула
 `[[ceil((@{level} + 2) / 6)]]`
 
 
-### Bardic Inspiration die
+### Кость Bardic Inspiration
 A handy formula for Bardic Inspiration die: `[[1d[[ 6 + 2*(floor((@{bard_level}) / 5)) ]] ]]`
-Provided by Doug E. / adjustment for multiclass by James M.
 
-
-
-# Barbarian
+# Варвар - Barbarian
 
 For the barbarian, most commonly you will want to set up a system for the rage damage bonus and perhaps the advantage on strength saving throws and checks.
 
