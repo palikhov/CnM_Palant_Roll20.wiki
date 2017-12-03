@@ -1,6 +1,10 @@
 # Обзор 
 
+***
+
 Это небольшая вики по организации игр по D&D 5e с использованием Roll20 как основного VTT (Virtual TableTop)
+
+
 
 ## 5eOGL Roll20 Character Sheet
 -[Character Sheet Info on Roll20 Wiki](https://wiki.roll20.net/5th_Edition_OGL_by_Roll20)
@@ -47,3 +51,4 @@ Now for some identities: "x less than A" is the inverse of "x greater than or eq
 
 мульти язычность: все на одной странице
 копии скриптов хранить / давать ссылки на оригиналы
+***
