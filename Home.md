@@ -1,10 +1,11 @@
 # Обзор 
 
-***
-
 Это небольшая вики по организации игр по D&D 5e с использованием Roll20 как основного VTT (Virtual TableTop)
-
-
+***
+Ближайшие планы
+[ ] Макросы
+[ ] Скрипты
+[ ] Использование листов персонажа для организации рабочего пространства
 
 ## 5eOGL Roll20 Character Sheet
 -[Character Sheet Info on Roll20 Wiki](https://wiki.roll20.net/5th_Edition_OGL_by_Roll20)
