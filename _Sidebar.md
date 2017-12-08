@@ -6,6 +6,8 @@
 
 #### [Трюки для 5eShaped](https://github.com/palikhov/palant_roll20_setup/wiki/Особенности-заполнения-листа-персонажа-5eShaped)
 ***
+#### [Полезные ссылки](https://github.com/palikhov/palant_roll20_setup/wiki/99.-Полезные-ссылки)
+***
 [Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/bookmarklets)
 ***
 
