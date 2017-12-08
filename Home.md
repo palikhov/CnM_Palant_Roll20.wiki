@@ -11,6 +11,15 @@
 [ ] Использование листов персонажа для организации рабочего пространства
 ***
 https://github.com/kcaf/d20-boilerplate
+
+# Макросы и скрипты для мастера (5eShaped)
+
+# Макросы и скрипты для игрока (5eShaped)
+
+# Макросы и скрипты для мастера (Roll20 5e OGL)
+
+# Макросы и скрипты для игрока (Roll20 5e OGL)
+
 ## 5eOGL Roll20 Character Sheet
 -[Character Sheet Info on Roll20 Wiki](https://wiki.roll20.net/5th_Edition_OGL_by_Roll20)
 
