@@ -4,4 +4,5 @@
 ***
 [Блог](https://palikhov.wordpress.com/)
 Работы над вики начаты: ```18.11.2017```
+
 [Источник вдохновения и идей](https://github.com/taylregriffin/poltergeishas_roll20_setup/wiki)
