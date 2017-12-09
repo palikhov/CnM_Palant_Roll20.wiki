@@ -5,10 +5,23 @@
 #### [Скрипты](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts)
 
 #### [Трюки для 5eShaped](https://github.com/palikhov/palant_roll20_setup/wiki/Особенности-заполнения-листа-персонажа-5eShaped)
+
 ***
-#### [Полезные ссылки](https://github.com/palikhov/palant_roll20_setup/wiki/99.-Полезные-ссылки)
+
+### Организация кампании Shaped 
+#### [Руководство для ДМ-а ]()
+#### [Руководство для игрока ]()
+
 ***
+
+### Организация кампании Shaped 
+#### [Руководство для ДМ-а ]()
+#### [Руководство для игрока ]()
+
+***
+
 [Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/bookmarklets)
+
 ***
 
 ***
