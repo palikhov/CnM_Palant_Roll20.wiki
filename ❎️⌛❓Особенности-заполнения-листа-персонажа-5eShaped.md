@@ -198,9 +198,10 @@ For an alternative setup, see the monks stunning strike, the paladin's divine sm
 ## Sneak Attack 
 Every rogue wants to have their sneak attack go off on a hit. To speed things up we can set it to roll on any attack.
 
-Since the sheet adds the ability already, we just need to reference it, see [Referencing Repeating Field Macros](https://bitbucket.org/mlenser/5eshaped/wiki/Referencing%20Attributes,%20Macros,%20and%20Repeating%20Sections#markdown-header-referencing-repeating-field-macros) on how.
+Поскольку лист персонажа добавляет эту характеристику класса автоматически, то нам остается просто на нее сослаться (см.
+ [Referencing Repeating Field Macros](https://bitbucket.org/mlenser/5eshaped/wiki/Referencing%20Attributes,%20Macros,%20and%20Repeating%20Sections#markdown-header-referencing-repeating-field-macros)  ).
 
-We get something that should look like `%{-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbzsmcxgwxdykaomof_roll}`. We will use this directy on the weapons in the offense section. We will enable the `freeform` section and paste that macro call on a new line (its important that this is on a new line).
+Мы получим что-то вроде `%{-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbzsmcxgwxdykaomof_roll}`. После этого используем полученное значение в макросе атаки оружием в секции offense - включим секцию `freeform` и вставим вызов макроса в нее с новой строки (!!! С НОВОЙ СТРОКИ - это важный нюанс).
 
 ![Rogue](https://bitbucket.org/repo/BrxKqk/images/1662495617-rogue_sneak_attack.png)
 
@@ -238,16 +239,16 @@ Then entered cantrip should look something like
 The Green-Flame Blade cantrip is another special case cantrip where the damage scales differently as no dice are rolled until level 5 or higher. To get the scaling cantrip formula so you don't have the remember to adjust the damage on this cantrips as you level, we make a small change to the formula in this case.
 
 
-**On Hit Damage:**
+**Основной урон при попадании:**
 
 `[[ceil((@{level} - 4) / 6)]]`
 
-**Secondary Target Damage:**
+**Урон вторичной цели:**
 
-`[[ceil((@{level} - 4) / 6)]]` PLUS `spellcasting mod`
+`[[ceil((@{level} - 4) / 6)]]` ПЛЮС `spellcasting mod`
 
-A entered green-flame blade should look like (note: the spellcasting mod was CHA is this case, change it to what it should be)
+Оформленный клинок зеленого пламени будет выглядеть приблизительно следующим образом (примечание: в данном случае использовалась Харизма как заклинательная характеристика, измените ее на то что будет необходимо Вам).
 
 ![green_flame_blade.png](https://bitbucket.org/repo/BrxKqk/images/891756291-green_flame_blade.png)
 
-**Note:** If you want to link the attacks/cantrip together, you can use an ability command button if the freeform of the offense section to reference the cantrip, or the freeform of the cantrip to reference the offense section. If you always use the cantrip with one attack however, it may be best to simply set up weapon attack and damage in the cantrip.
+**Примечание:** Если вы хотите связать атаки и заговор (кантрип) вместе, то вы можете использовать ability command button  используя freeform для секции  offense для того чтобы установить ссылку на кантрип  или freeform для кантрипа чтобы сослаться на секцию offense. Если же вы планируете использовать кантрип вместе с одной атакой постоянно, возможно просто следует настроить оружейную атаку и урон с учетом кантрипа.
