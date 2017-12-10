@@ -91,7 +91,9 @@ The maneuvers of the battlemaster is a feature that commonly needs to be set up.
 
 ### Кость Superiority
 
-Удобная формула для определения кости Superiority в зависимости от уровня `[[1d[[ 8 + 2*(floor((@{fighter_level}) / 9)) ]] ]]`
+Удобная формула для определения кости Superiority в зависимости от уровня: 
+
+`[[1d[[ 8 + 2*(floor((@{fighter_level}) / 9)) ]] ]]`
 
 ### Maneuvers 
 
@@ -124,8 +126,7 @@ The maneuvers of the battlemaster is a feature that commonly needs to be set up.
 
 ![fighter_dice_linked.png](https://bitbucket.org/repo/BrxKqk/images/3196918825-fighter_dice_linked.png)
 
-Примечание. Каждая кнопка находится на новой строке, так что они тоже будут выводиться на овой строке. И это будет выглядеть следующим образом когда Вы будете использовать Макрос Кости Superiority button is on a new line so they appear on a new line in the out. 
-
+**Примечание.** Каждая кнопка находится на новой строке, так что они тоже будут выводиться на овой строке. И это будет выглядеть следующим образом когда Вы будете использовать Макрос Кости Superiority 
 
 ![fighter_dice_output.png](https://bitbucket.org/repo/BrxKqk/images/2944721547-fighter_dice_output.png)
 
@@ -156,22 +157,23 @@ You can then apply this to the `freetext/content` or `freeform` fields of each a
 For an alternative setup, see the paladin's divine smite, the ranger's colossus slayer, or the rogue's sneak attack for variant setups.
 
 
-# Paladin
+# Паладин
 
 ## Divine Smite
+
+Многие паладины часто используют слоты заклинаний для своей способности Божественная Кара, поэтому кнопка с быстрым доступом к ней из меню атак ускоряет процесс боя.
+
 Many paladins commonly use spells slots on divine smite so having a button on attacks to quickly use the ability is a nice way to speed things up. 
 
-Since the sheets adds the divine smite feature automatically, we just need to reference the macro. See [Referencing Repeating Field Macros](https://bitbucket.org/mlenser/5eshaped/wiki/Referencing%20Attributes,%20Macros,%20and%20Repeating%20Sections#markdown-header-referencing-repeating-field-macros) on how.
+Поскольку лист персонажа добавляет эту способность автоматически, нам надо просто установить связь между атаками, способностью и слотами заклинаний. Смотрите [Referencing Repeating Field Macros](https://bitbucket.org/mlenser/5eshaped/wiki/Referencing%20Attributes,%20Macros,%20and%20Repeating%20Sections#markdown-header-referencing-repeating-field-macros) чтобы понять как это делать.
 
-You will get something that looks like `%{-KpBU_gfHySx6uBOLOw-|repeating_classfeature_-kpbvnzeyjw0gvzkq1zs_roll}`. Then you convert it to a button that should look like
+Вы получите что-то, что будет выглядеть подобно `%{-KpBU_gfHySx6uBOLOw-|repeating_classfeature_-kpbvnzeyjw0gvzkq1zs_roll}`. После преобразования ее в макрос кнопки он будет выглядеть следующим образом `[Divine Smite](~-KpBU_gfHySx6uBOLOw-|repeating_classfeature_-kpbvnzeyjw0gvzkq1zs_roll)`
 
-`[Divine Smite](~-KpBU_gfHySx6uBOLOw-|repeating_classfeature_-kpbvnzeyjw0gvzkq1zs_roll)`
-
-You can then put this in the `freetext/content` or `freeform` sections of either the offense section or as an attacher. Below is the smite in the `content` section of an weapon, for an attacher example see the monks stunning strike above.
+После этого вы можете вставить этот макрос или в секцию `freetext/content` или в секцию `freeform` или в  offense section или используя attacher. Ниже показана кнопка вызова этой способности в секции `content` оружия, для примера с attacher посмотрите способность монахов stunning strike выше.
 
 ![paladin_divine_smite.png](https://bitbucket.org/repo/BrxKqk/images/903306777-paladin_divine_smite.png)
 
-For an alternative setup, see the monks stunning strike, the ranger's colossus slayer, or the rogue's sneak attack for variant setups.
+Альтернативные подходы были реализованы при подготовке способностей монахов stunning strike, рейнджера colossus slayer, или смертоносной атаки авантюриста (rogue's sneak attacl) . 
 
 # Ranger (Hunter)
 
@@ -215,7 +217,7 @@ Then, when you make a weapon attack, the sneak attack will automatically rolls a
 For an alternative setup, see the monks stunning strike, the paladin's divine smite, or the ranger's colossus slayer for variant setups.
 
 
-# Spells
+# Заклинания
 Some spells like booming blade and green-flame blade need a slightly different setup to work like other spells. Here is a listing of ways to setup these special cases.
 
 ## Booming Blade
