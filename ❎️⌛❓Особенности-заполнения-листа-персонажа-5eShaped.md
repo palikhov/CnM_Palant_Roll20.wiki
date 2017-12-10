@@ -12,124 +12,125 @@
 
 
 ### Кость Bardic Inspiration
-A handy formula for Bardic Inspiration die: `[[1d[[ 6 + 2*(floor((@{bard_level}) / 5)) ]] ]]`
+Удобная формула для определения кости Bardic Inspiration : `[[1d[[ 6 + 2*(floor((@{bard_level}) / 5)) ]] ]]`
 
 # Варвар - Barbarian
 
-For the barbarian, most commonly you will want to set up a system for the rage damage bonus and perhaps the advantage on strength saving throws and checks.
+Основное что необходимо учитывать у варвара так это увеличение урона и получение преимущества на проверки Силы в ярости, получение преимущества на инициативу с 7 уровня а также увеличение количества кубов оружия при определении критического урона 
 
-## Rage Damage
-That to the new modifier section, you can include the damage there
+## Урон в ярости - Rage Damage
 
+Используя секцию **MODIFIERS** в листе персонажа, можно отмечать бонус к урону в ней
 ![rage_damage.png](https://bitbucket.org/repo/BrxKqk/images/1472082866-rage_damage.png)
 
-**NOTE:** As this damage applies to melee weapons, this will apply to dex based weapons as well. Rare for a barbarian but if you are playing one that uses a mix a lot for melee weapons you may want to consider an alternative listed below.
-
-***Alternatives:*** If for some reason the above doesn't work for your barbarian, you could either enter weapons manually and add the rage damage bonus into the damage field on each weapon as a rage version of it or you could simply add a reminder about the damage as an attacher as seen here.
+>**NOTE:** Поскольку этот урон будет добавляться ко всем оружиям ближнего боя, то атаки с использованием ловкости при определении бонуса на попадание также получат этот бонус к урону. Конечно, у варвара такое встречается не часто, но если Вы играете варваром который использует смесь различных оружий, то Вам, возможно, стоит рассмотреть и другие варианты, описанные ниже
+***Альтернативы:*** Если рассматривать другие способы учитывать урон в ярости, то одним из вариантов является создание для каждого из оружий отдельного макроса на атаку, который уже будет учитывать бонус от ярости в уроне или просто добавить напоминание в виде attacher (см.рис.).
 
 
 ![barb_rage_damage_attacher.png](https://bitbucket.org/repo/BrxKqk/images/3029375648-barb_rage_damage_attacher.png)
 
 
-## Rage Advantage on Strength Checks and Saves
+## Преимущество на проверки и спас-броски по Силе - Rage Advantage on Strength Checks and Saves
 
-Checks can't be simply set with a modifier like damage or attack bonuses can be so when it comes to advantage on the strength checks and saving throws that rages gives it is most commonly just remembered but that doesn't always work out.
+Для проверок характеристики не достаточно просто добавить модификатор, как мы это сделали для урона, поэтому чаще всего это просто запоминают, но это не всегда срабатывает :-)
 
-**Method 1:** Remember and use the sheet settings to switch to advantage when making a strength check or save.
+**Метод  1:** Помнить и используя настройки листа персонажа переключаться на преимущество при проверках Силы или спас-бросках по Силе (плохой вариант).
 
-**Method 2:** Set up an attacher to remind you. The attacher should look something like.
+**Метод   2:** Дополнить attacher напоминанием. Такой attacher будет выглядеть будет выглядеть приблизительно следующим образом
 
 ![barb_rage_checks_save_reminder.png](https://bitbucket.org/repo/BrxKqk/images/1396398710-barb_rage_checks_save_reminder.png)
 
-Which will give you a reminder like so.
-
+А уже напоминание будет выглядеть так.
 ![barb_rage_advantage.png](https://bitbucket.org/repo/BrxKqk/images/3492093758-barb_rage_advantage.png)
 
 
-# Cleric (Life Domain)
-For the cleric, the most commonly asked abilties to setup are the life cleric's abilities for healing. For these, the suggested methods are listed below.
+# Cleric 
 
+## Life Domain
+Для клерика наиболее часто возникающим вопросом является настройка способностей клерика Жизни к лечению. Основные варианты настройки показаны ниже.
 
+### Disciple of Life
 
-## Disciple of Life
-For this, you need to add 2+the spells level.
+Это свойство клерика Жизни позволяет добавлять при лечении дополнительно 2+уровень заклинания
 
-For the +2 to healing, this can be done through an modifier like so.
+Что касается бонуса +2 то это можно легко установить с использованием модификатора (modifier).
 
 ![cleric_disciple_of_life.png](https://bitbucket.org/repo/BrxKqk/images/2431706697-cleric_disciple_of_life.png)
 
-Then on any healing spells you put the base level of the spell in the bonus field and put a 1 in the higher level field. For example, cure wounds should look like
+Тогда на любом лечащем заклинании необходимо будет просто добавить уровень заклинания в бонусное поле и поставить "1" в поле для определения эффекта от ячейки (слота) более высокого уровня. К примеру, следующим образом
 
 ![cleric_disciple_cure_wounds.png](https://bitbucket.org/repo/BrxKqk/images/1780311234-cleric_disciple_cure_wounds.png)
 
-If you don't want the modifier as well, you can just add the spell level +2 into the base healing field for each spell.
+Если же вы не хотите использовать и модификатор, то вы просто можете добавить уровень заклинания +2 в базовое поле лечения для каждого заклинания.
 
+### Blessed Healer
 
-## Blessed Healer
-While this feature can be just commonly healed without much setup, you can set it up to always reference the amount healed with the output text as well.
+Хотя эту способность легко использовать без подобной настройки, вы можете его настроить следующим образом чтобы всегда видеть вылеченное количество хит-поинтов в конечном тексте в Roll20. 
 
 First setup the class feature like so
 
 ![blessed_healer_trait.png](https://bitbucket.org/repo/BrxKqk/images/1144260021-blessed_healer_trait.png)
 
-The `?{Spell Level}` is important if you want the proper amount done for you.
-
-Then get the refernce for this traits macro which should look something like. See [Referencing Repeating Field Macros](https://bitbucket.org/mlenser/5eshaped/wiki/Referencing%20Attributes,%20Macros,%20and%20Repeating%20Sections#markdown-header-referencing-repeating-field-macros) for details
+Часть  `?{Spell Level}` является важной если мы хотим определять количество лечения корректно. После это получим ссылку на is макрос для этого свойства и она будет выглядеть приблизительно следующим образом. Смотрите [Referencing Repeating Field Macros](https://bitbucket.org/mlenser/5eshaped/wiki/Referencing%20Attributes,%20Macros,%20and%20Repeating%20Sections#markdown-header-referencing-repeating-field-macros) для подробностей. 
 `%{NAME|repeating_classfeature_-kpamr7x24byolguahs9_roll}`
 
-Then you want to enable freeform sections on the settings tab of the sheet and place this macro call on a new line in the freeform section of healing spells.
+Тогда вы должны в настройках своего листа персонажа включить секцию freeform  и поставить вызов этого макроса с новой строки в секцию freeform  для лечащих заклинаний.
 
 ![cleric_blessed_healer_cure_wounds.png](https://bitbucket.org/repo/BrxKqk/images/4077912231-cleric_blessed_healer_cure_wounds.png)
 
-This means when you cast that spell, the blessed healer will automatically output after the spell with the amount you heal.
+Это означает что каждый раз когда вы будете использовать это заклинание Blessed Healer будет автоматически добавляться к общему количеству вылеченных хит-поинтов.
 
+# Fighter 
 
-# Fighter (Battlemaster)
+## Battlemaster
+
 The maneuvers of the battlemaster is a feature that commonly needs to be set up. Below is a method that should work with the companion script to auto decrease the number of uses as well.
 
+### Кость Superiority
 
-## Maneuvers 
+Удобная формула для определения кости Superiority в зависимости от уровня `[[1d[[ 8 + 2*(floor((@{fighter_level}) / 9)) ]] ]]`
 
-**Step 1:**
-First, set up the feature in the class features section as seen here.
+### Maneuvers 
 
-![Superiority Dice](https://bitbucket.org/repo/BrxKqk/images/1989511835-fighter_dice.png)
+**Шаг 1:**
+Сначала установим это свойство (как и на рисунке ниже)
 
-***Note:*** If you want to handle crit damage, you can add a secondary damage as a plus to the other damage for when the attack crits.
+![Кость Superiority ](https://bitbucket.org/repo/BrxKqk/images/1989511835-fighter_dice.png)
 
+>***Note:*** Если вы хотите быть готовым и к критическим попаданиям вы можете добавить вспомогательный урон как бонус к к любому другому урону во время критического попадания.
 
-**Step 2:**
-Next add you maneuvers as class features as seen in the following examples.
+**Шаг 2:**
 
+Добавляем в классовые свойства маневры как показано в примере.
 
 ![fighter_maneuver_1.png](https://bitbucket.org/repo/BrxKqk/images/3497741591-fighter_maneuver_1.png)
 ![fighter_maneuver_2.png](https://bitbucket.org/repo/BrxKqk/images/3403943960-fighter_maneuver_2.png)
 ![fighter_maneuver_3.png](https://bitbucket.org/repo/BrxKqk/images/816141349-fighter_maneuver_3.png)
 
 
-**Step 3:** Set up reference buttons in the superiority dice macro that links to the maneuvers. First get the a macro referencs for the maneuvers (See [Referencing Repeating Field Macros](https://bitbucket.org/mlenser/5eshaped/wiki/Referencing%20Attributes,%20Macros,%20and%20Repeating%20Sections#markdown-header-referencing-repeating-field-macros) on how to get these).
+**Шаг 3:** Устанавливаем кнопки для выозова макроса кости превосходвства который ссылается на все доступные маневры. Сначала получим ссылку на макросы для маневров get the a macro referencs for the maneuvers (See [Referencing Repeating Field Macros](https://bitbucket.org/mlenser/5eshaped/wiki/Referencing%20Attributes,%20Macros,%20and%20Repeating%20Sections#markdown-header-referencing-repeating-field-macros) on how to get these).
 
-Given us the following `%{-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfep7affesi4wnmzy_roll}`, `%{-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfgmvsptfyyt7jtvz_roll}`, `%{-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfkcw59avan-eauzx_roll}`. We then convert them into ability buttons by changing the `{}` brackets into `()` brackets with a `~` after the `(` bracket, removing the `%` and adding `[text]` in front of them. Converted they look like:
+Используя следующий подход  `%{-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfep7affesi4wnmzy_roll}`, `%{-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfgmvsptfyyt7jtvz_roll}`, `%{-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfkcw59avan-eauzx_roll}` мы потом сконвертируем их в **ability buttons** заменяя скобки `{}`  на `()` скобки и с помощью  `(` `~`bracket, removing the `%` and adding `[text]` in front of them. Converted they look like:
 
-`[Trip Attack](~-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfep7affesi4wnmzy_roll)`, `[Pushing Attack](~-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfgmvsptfyyt7jtvz_roll)`, `[Commanders Strike](~-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfkcw59avan-eauzx_roll)`
+`[Trip Attack](~-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfep7affesi4wnmzy_roll)`, 
+`[Pushing Attack](~-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfgmvsptfyyt7jtvz_roll)`, 
+`[Commanders Strike](~-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbfkcw59avan-eauzx_roll)`
 
-**Step 4:**
-Add these ability command buttons to the `freetext` or `freeform` fields of the Superiority Dice ability. Below, `freeform` was used with the `{{text_big=}}` style in the template.
+**Шаг 4:**
+Добавьте эти **ability command buttons** в поле  `freetext` или `freeform`  свойства **Superiority**. Тем не менее , при заполнении `freeform` использовался стиль `{{text_big=}}` в шаблоне.
 
 ![fighter_dice_linked.png](https://bitbucket.org/repo/BrxKqk/images/3196918825-fighter_dice_linked.png)
 
-Note Every button is on a new line so they appear on a new line in the out. 
+Примечание. Каждая кнопка находится на новой строке, так что они тоже будут выводиться на овой строке. И это будет выглядеть следующим образом когда Вы будете использовать Макрос Кости Superiority button is on a new line so they appear on a new line in the out. 
 
-This should give you the following when you output the Superiority Dice macro
 
 ![fighter_dice_output.png](https://bitbucket.org/repo/BrxKqk/images/2944721547-fighter_dice_output.png)
 
-**Step 5:** 
-Lastly, you link the Superiority Dice macro to you attacks. It is suggested to use the ability command button method as it was used for the maneuvers.
+**Шаг 5:** 
+И последнее, мы добавляем ссылку на Кость Superiority Dice к атакам. Предположительно лучше использовать метод подобный более быстрый. 
+Используя этот же метод мы получили Using the same method we get `%{-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbeu4j6n3xrwn886x3_roll}`  и сконвертировали ее в кнопку `[Кости Superiority](~-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbeu4j6n3xrwn886x3_roll)`
 
-Using the same method we get `%{-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbeu4j6n3xrwn886x3_roll}` and convert it to the button of `[Superiority Dice](~-KpAcmhct77IjozMe2FS|repeating_classfeature_-kpbeu4j6n3xrwn886x3_roll)`
-
-You can then add it to the `freetext` or `freeform` sections of each weapon or add it to all offense items by using an attacher as seen here.
+Также вы можете добавить ее в секцми `freetext` или `freeform` для каждого оружия или использовать подход с аттачером.
 
 ![fighter_attacher.png](https://bitbucket.org/repo/BrxKqk/images/3027953400-fighter_attacher.png)
 
