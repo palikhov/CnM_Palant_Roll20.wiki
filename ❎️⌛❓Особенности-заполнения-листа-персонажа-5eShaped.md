@@ -1358,3 +1358,5 @@ heal_query_toggle|Give you 0 or a query for a value to add to the heal roll
 heal_higher_level_dice|The number of dice to roll per level increase
 higher_level_heal|The flat bonus to add per level increase 
 
+# Использование Player's Menu, Player's Tools
+![imagew](/palant_roll20_setup/img-player-menu01.png)
