@@ -1359,4 +1359,6 @@ heal_higher_level_dice|The number of dice to roll per level increase
 higher_level_heal|The flat bonus to add per level increase 
 
 # Использование Player's Menu, Player's Tools
-![imagew](/palant_roll20_setup/img-player-menu01.png)
+![](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img-player-menu01.png)
+
+![](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img-player-menu02.png)
