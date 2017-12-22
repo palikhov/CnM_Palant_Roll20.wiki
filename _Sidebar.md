@@ -1,8 +1,8 @@
 ### [ГЛАВНАЯ](https://github.com/palikhov/palant_roll20_setup/wiki)
 ***
-#### ❎️⛏[Макросы](https://github.com/palikhov/palant_roll20_setup/wiki/01.--❎️⛏Макросы)
+#### ❎️⛏[Макросы](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы)
 
-#### ❎️⛏[Скрипты](https://github.com/palikhov/palant_roll20_setup/wiki/02.-❎️⛏API-Scripts)
+#### ❎️⛏[Скрипты](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts)
 
 
 
