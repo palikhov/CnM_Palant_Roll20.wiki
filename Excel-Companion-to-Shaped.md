@@ -9,6 +9,15 @@
 
 ## Feats
 
+```
+[Actor](!setattr {{
+--sel
+--replace
+--repeating_feat_-create_name|Actor
+--repeating_feat_-create_content|You have advantage on Charisma (Deception) and Charisma (Performance) checks when trying to pass yourself off as a different person.)}}
+```
+[Roll20 forum link](https://app.roll20.net/forum/post/5698432/npc-directory-macro-and-spreadsheet/?pageforid=5698432#post-5698432)
+
 ## Racial Features and Traits
 
 ## Backgrond Features 
