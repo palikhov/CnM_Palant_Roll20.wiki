@@ -1,7 +1,11 @@
 ## Общее описание
 Дополнение состоит из двух частей: собственно Excel, в котором проводится формирование макросов
 
+**НЕОБХОДИМЫЙ СКРИПТ**: 🌎[https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#chatsetattr](СhatSetAttr)
+
 ## Class Features
+
+![Class features importing to character sheet](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/IMG_CLASS_FEATURES_IMPORT01.png)
 
 ## Feats
 
