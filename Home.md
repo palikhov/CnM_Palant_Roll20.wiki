@@ -5,9 +5,10 @@
 ***
 Ближайшие планы
 
-GMUtils
+[GMUtils](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#gmutils)
 
-Заполнение листа персонажа Shaped
+[Заполнение листа персонажа Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/05.-Особенности-заполнения-листа-персонажа-5eShaped)
+
 ***
 
 ## Текущий статус
