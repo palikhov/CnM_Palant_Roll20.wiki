@@ -23,5 +23,6 @@
 ## Backgrond Features 
 
 ## Links
+Based on [Character Class Builder Macro for Shaped](https://app.roll20.net/forum/post/5806244/character-class-builder-macro-for-shaped-d-and-d-5e/?pageforid=5806244#post-5806244)
 
 [Download Excel Companion to Shaped  v.0.5.0beta](https://github.com/palikhov/palant_roll20_setup/raw/master/ExcelShapedCompanion_v_0_5_0.xlsx)
