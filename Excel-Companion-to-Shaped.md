@@ -1,6 +1,13 @@
 ## Общее описание
+Дополнение состоит из двух частей: собственно Excel, в котором проводится формирование макросов
 
 ## Class Features
+
+## Feats
+
+## Racial Features and Traits
+
+## Backgrond Features 
 
 ## Links
 
