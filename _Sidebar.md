@@ -24,7 +24,10 @@
 
 
 ***
-[Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/bookmarklets)
+
+## 🚫❓[F.A.Q.](https://github.com/palikhov/palant_roll20_setup/wiki/FAQ)
+
 ***
+[Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/bookmarklets)
 
 ***
