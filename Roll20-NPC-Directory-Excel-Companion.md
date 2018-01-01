@@ -9,5 +9,5 @@ version 0.1.0
 # Download
 
 ```
-[]()
+[Roll20 NPC Directory Excel Companion v.0.1.0](https://github.com/palikhov/palant_roll20_setup/raw/master/Roll20_NPC_Directory_Companion.xlsx)
 ```
