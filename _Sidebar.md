@@ -20,7 +20,7 @@
 
 ***
 
-## [Обратная связь](https://github.com/palikhov/palant_roll20_setup/wiki/Contacts)
+## 📩[Обратная связь](https://github.com/palikhov/palant_roll20_setup/wiki/Contacts)
 
 
 ***
