@@ -38,3 +38,5 @@
 🚫[R20 NPC Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-NPC-Directory-Excel-Companion)
 
 🚫[R20 Features Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Excel-Companion-to-Shaped)
+
+🚫[R20 Tables Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-Rollable-Tables-Import-Excel-Companion)
