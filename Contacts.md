@@ -1,0 +1,1 @@
+Обратная связь: [Discord hub League of Brave and Reckless Adventurers](https://discord.gg/yVbMkp) либо здесь на Github через Issues или palikhov@outlook.com
