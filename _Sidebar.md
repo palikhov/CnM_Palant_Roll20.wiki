@@ -20,10 +20,11 @@
 
 ***
 
-[Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/bookmarklets)
+## [Обратная связь](https://github.com/palikhov/palant_roll20_setup/wiki/Contacts)
+
 
 ***
-
+[Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/bookmarklets)
 ***
 
 ***
