@@ -1,3 +1,7 @@
+https://getemoji.com/
+
+https://www.emojicopy.com/
+
 ✉️ 📩 📨
 
 
