@@ -2,10 +2,13 @@
 
 Блог посвященный Adventurers League [Adventurers League Online](https://adventurersleague.wordpress.com/)
 
-[Adventurers League Wiki](http://adventurersleague.wikia.com/wiki/Adventurersleague_Wiki)
+Базовая, в данный момент не функционирует [Adventurers League Wiki](http://adventurersleague.wikia.com/wiki/Adventurersleague_Wiki)
 ***
 [Блог автора](https://palikhov.wordpress.com/)
+
 Работы над вики начаты: ```18.11.2017```
+
+Благодарности: xattttta, Shervo, Damir, Byrricade
 ***
 Credits:
 
