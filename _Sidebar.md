@@ -21,7 +21,8 @@
 #### ❎️⛏[Руководство для игрока ](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL)
 
 ***
-
+🚫[Использование вкладки "Журнал" и заметок в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/08.-Использование-Журнала-(Journal)-в-Roll20)
+***
 ## 📩[Обратная связь](https://github.com/palikhov/palant_roll20_setup/wiki/Contacts)
 
 
@@ -31,10 +32,10 @@
 
 ***
 
-[Полезные видео](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-видео)
+🚫[Полезные видео](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-видео)
 
 ***
-[Пользовательские скрипты - Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/Пользовательские-скрипты-bookmarklets)
+🚫[Пользовательские скрипты - Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/Пользовательские-скрипты-bookmarklets)
 
 ***
 # Companions
