@@ -8,5 +8,5 @@
 
 то 
 
-милости просим на [Discord hub League of Brave and Reckless Adventurers](https://discord.gg/yVbMkp) либо здесь на Github через [Issues]() или на худой конец пишите на palikhov@outlook.com
+милости просим на [Discord hub League of Brave and Reckless Adventurers](https://discord.gg/yVbMkp) либо здесь на Github через [Issues](https://github.com/palikhov/palant_roll20_setup/issues) или на худой конец пишите на palikhov@outlook.com
 
