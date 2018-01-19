@@ -22,6 +22,8 @@
 
 ***
 🚫[Использование вкладки "Журнал" и заметок в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/08.-Использование-Журнала-(Journal)-в-Roll20)
+
+🚫[Изменение внешнего вида Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/09.-Изменение-внешнего-вида-Roll20-с-использованием-Stylish-или-Freestyler)
 ***
 ## 📩[Обратная связь](https://github.com/palikhov/palant_roll20_setup/wiki/Contacts)
 
