@@ -34,7 +34,7 @@
 [Полезные видео](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-видео)
 
 ***
-[Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/bookmarklets)
+[Пользовательские скрипты - Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/Пользовательские-скрипты-bookmarklets)
 
 ***
 # Companions
