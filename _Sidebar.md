@@ -1,6 +1,6 @@
 ### [ГЛАВНАЯ](https://github.com/palikhov/palant_roll20_setup/wiki)
 ***
-## [Руководство по Roll20 для начинающих](https://github.com/palikhov/palant_roll20_setup/raw/master/Roll20%20guide%20by%20Basil.pdf)
+## 📥[Руководство по Roll20 для начинающих](https://github.com/palikhov/palant_roll20_setup/raw/master/Roll20%20guide%20by%20Basil.pdf)
 ***
 #### ❎️⛏[Макросы](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы)
 
