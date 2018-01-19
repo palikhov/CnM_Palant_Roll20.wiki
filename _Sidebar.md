@@ -1,6 +1,6 @@
 ### [ГЛАВНАЯ](https://github.com/palikhov/palant_roll20_setup/wiki)
 ***
-### [DONATE]()
+### [DONATE](https://github.com/palikhov/palant_roll20_setup/wiki/Donate)
 ***
 
 #### 📥[Скачать Руководство по Roll20 для начинающих]
