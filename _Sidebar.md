@@ -30,6 +30,10 @@
 ## 🚫❓[F.A.Q.](https://github.com/palikhov/palant_roll20_setup/wiki/FAQ)
 
 ***
+
+[Полезные видео](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-видео)
+
+***
 [Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/bookmarklets)
 
 ***
