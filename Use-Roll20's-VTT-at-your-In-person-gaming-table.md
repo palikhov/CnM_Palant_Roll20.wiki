@@ -1,0 +1,1 @@
+https://wiki.roll20.net/Using_Roll20_while_Playing_In-Person
