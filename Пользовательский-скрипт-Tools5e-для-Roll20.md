@@ -1,6 +1,6 @@
 onfo about 5etoolsr20 userscript
 
-Для использования скрипта требуется расширение Tampermonkey ([Store Opera](https://addons.opera.com/ru/extensions/details/tampermonkey-beta/?display=en) [home](https://tampermonkey.net/) [google chrome store](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) [firefox addon](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/) )
+Для использования скрипта требуется расширение Tampermonkey ([home](https://tampermonkey.net/) ||| [Store Opera](https://addons.opera.com/ru/extensions/details/tampermonkey-beta/?display=en) |||   [google chrome store](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) ||| [firefox addon](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/) )
 
 ![tampermonkey](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/IMG-tampermonkey-01.png)
 
