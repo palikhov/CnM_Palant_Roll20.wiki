@@ -50,8 +50,8 @@
 
 
 ***
-## ENGLISH VERSION
+## 🚫ENGLISH VERSION
 
-### [DM's Guide OGL](https://github.com/palikhov/palant_roll20_setup/wiki/5eOGL-DM-Info---English)
+### 🚫[DM's Guide OGL](https://github.com/palikhov/palant_roll20_setup/wiki/5eOGL-DM-Info---English)
 
-### [Player's Guide OGL](https://github.com/palikhov/palant_roll20_setup/wiki/5eOGL-Player-Info---English)
+### 🚫[Player's Guide OGL](https://github.com/palikhov/palant_roll20_setup/wiki/5eOGL-Player-Info---English)
