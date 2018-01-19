@@ -51,7 +51,7 @@
 
 🚫Sorcerer  ([OGL]() ||| [Shaped]() )
 
-Magic Items - Staff of Power ([OGL]() ||| [Shaped]() ), Robe of Archimage ([OGL]() ||| [Shaped]() ), Rod of Pact Keeper ([OGL]() ||| [Shaped]() ), Sunblade ([OGL]() ||| [Shaped]() )
+Magic Items - 🚫Staff of Power ([OGL]() ||| [Shaped]() ), 🚫Robe of Archimage ([OGL]() ||| [Shaped]() ), 🚫Rod of Pact Keeper ([OGL]() ||| [Shaped]() ), 🚫Sunblade ([OGL]() ||| [Shaped]() )
 
 
 
@@ -74,17 +74,6 @@ Magic Items - Staff of Power ([OGL]() ||| [Shaped]() ), Robe of Archimage ([OGL]
 
 
 
-
-
-
-## Макросы и скрипты для мастера (Roll20 5e OGL)
-
-## Макросы и скрипты для игрока (Roll20 5e OGL)
-
-### Документация по 5eOGL Roll20 Character Sheet
-* Информация и описание листа персонажа на Roll20 wiki[Character Sheet Info on Roll20 Wiki](https://wiki.roll20.net/5th_Edition_OGL_by_Roll20)
-* Детальное описание template на Roll20 wiki [Roll Templates which are used in 5eOGL Roll20 Character Sheet](https://wiki.roll20.net/D%26D_5e_OGL_Roll_Templates)
-* Последний тред по обсуждению листа персонажа [Roll20 forum]()
 
 
 
