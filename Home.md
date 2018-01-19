@@ -62,7 +62,9 @@ Magic Items - 🚫Staff of Power ([OGL]() ||| [Shaped]() ), 🚫Robe of Archimag
 
 
 
+## Совет.
 
+Где найти ссылку на библиотеку загруженных в Ролл20 изображений? Ответ - [здесь](https://marketplace.roll20.net/library/)
 
 
 
