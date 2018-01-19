@@ -17,13 +17,13 @@
 ***
 
 ### Организация кампании с использованием листа персонажа 5e OGL Roll20
-#### 🚫[Руководство для ДМ-а ](https://github.com/palikhov/palant_roll20_setup/wiki/07.-Пошаговое-руководство-для-ДМ-а-по-настройке-ROLL20-(5e-OGL-Roll20))
+#### ❌❎️[Руководство для ДМ-а ](https://github.com/palikhov/palant_roll20_setup/wiki/07.-Пошаговое-руководство-для-ДМ-а-по-настройке-ROLL20-(5e-OGL-Roll20))
 #### ❎️⛏[Руководство для игрока ](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL)
 
 ***
-🚫[Использование вкладки "Журнал" и заметок в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/08.-Использование-Журнала-(Journal)-в-Roll20)
+❌❎️[Использование вкладки "Журнал" и заметок в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/08.-Использование-Журнала-(Journal)-в-Roll20)
 
-🚫[Изменение внешнего вида Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/09.-Изменение-внешнего-вида-Roll20-с-использованием-Stylish-или-Freestyler)
+❌❎️[Изменение внешнего вида Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/09.-Изменение-внешнего-вида-Roll20-с-использованием-Stylish-или-Freestyler)
 ***
 ## 📩[Обратная связь](https://github.com/palikhov/palant_roll20_setup/wiki/Contacts)
 
@@ -37,13 +37,13 @@
 🚫[Полезные видео](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-видео)
 
 ***
-🚫[Пользовательские скрипты - Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/Пользовательские-скрипты-bookmarklets)
+❌❎️[Пользовательские скрипты - Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/Пользовательские-скрипты-bookmarklets)
 
 ***
 # Companions
 
-🚫[R20 NPC Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-NPC-Directory-Excel-Companion)
+❌❎️[R20 NPC Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-NPC-Directory-Excel-Companion)
 
-🚫[R20 Features Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Excel-Companion-to-Shaped)
+❌❎️[R20 Features Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Excel-Companion-to-Shaped)
 
-🚫[R20 Tables Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-Rollable-Tables-Import-Excel-Companion)
+❌❎️[R20 Tables Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-Rollable-Tables-Import-Excel-Companion)
