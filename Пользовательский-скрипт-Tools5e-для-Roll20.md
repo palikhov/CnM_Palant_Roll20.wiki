@@ -1,4 +1,6 @@
-onfo about 5etoolsr20 userscript
+Пользовательский скрипт для Roll20 Dnd5e
+
+[Предыдущая версия обзора](https://github.com/palikhov/palant_roll20_setup/wiki/Использование-скрипта-5etools)
 
 Для использования скрипта требуется расширение Tampermonkey ([home](https://tampermonkey.net/) ||| [Store Opera](https://addons.opera.com/ru/extensions/details/tampermonkey-beta/?display=en) |||   [google chrome store](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) ||| [firefox addon](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/) )
 
