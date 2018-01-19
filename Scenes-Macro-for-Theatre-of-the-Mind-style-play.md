@@ -82,3 +82,6 @@ Some notes:
 
 Thanks to The Aaron, for Token-mod, and to Scott C. for Roll20 Audio Master. These folks have added a huge amount of value to my Roll20 subscription.
 All images shown are found with Google Image search and used for demonstration purposes only. No copyright infringement is intended.
+
+
+Source: https://app.roll20.net/forum/post/5974262/scenes-macro-for-theatre-of-the-mind-style-play
