@@ -1,3 +1,6 @@
+Активно принимаю [Donate](https://github.com/palikhov/palant_roll20_setup/wiki/Donate)
+
+***
 Мой дискорд хаб: [Invite to League of Brave & Reckless Adventurers](https://discord.gg/tGFREQ)
 
 Блог посвященный Adventurers League [Adventurers League Online](https://adventurersleague.wordpress.com/)
