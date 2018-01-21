@@ -8,6 +8,16 @@
 
 Основные возможности (v.0.9.3)
 
+Import all Monsters to character sheets with tokens and full macros for attacks/skills.
+Import all Items as handouts. 
+Import all Spells as handouts capable of drag and drop to character sheets.
+Import all Mystic Psionics Disciplines as handouts and capable of dragging to sheets.
+Import all Feats as handouts capable of dragging to sheets.
+Import full Aventures as handouts. Functional but still in progress.
+Configuration options for monster token bars and bar visibility (i.e. show middle bar with health and right bar with ac and display health to everyone)
+Turn Tracker improvements such as HP/AC, editable text and clickable sheet opening with config options.
+Ability to delete everything in a journal folder with one click.
+
 Этот скрипт значительно облегчает жизнь как игроку так и мастеру, и позволяет:
 
 импортировать монстров сразу с токенами (5e ogl, shaped требует конверсии)
