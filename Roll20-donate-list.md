@@ -33,7 +33,7 @@ $19.95
 
 [Creatures 1](https://marketplace.roll20.net/browse/set/1863/transportaton-sensations-sky-ships) - 
 
-[Creatures 1](https://marketplace.roll20.net/browse/set/1857/boss-monster-token-set-10) - 
+[Boss Monster Token Set 10](https://marketplace.roll20.net/browse/set/1857/boss-monster-token-set-10) - 
 
 [Creatures 1](https://marketplace.roll20.net/browse/set/1830/jans-token-pack-8-underdark-2) -
 
