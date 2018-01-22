@@ -33,14 +33,14 @@ $19.95
 
 [Creatures 1](https://marketplace.roll20.net/browse/set/1863/transportaton-sensations-sky-ships) - 
 
-[Boss Monster Token Set 10](https://marketplace.roll20.net/browse/set/1857/boss-monster-token-set-10) - 
+[Boss Monster Token Set 10](https://marketplace.roll20.net/browse/set/1857/boss-monster-token-set-10) - $4.99
 
-[Creatures 1](https://marketplace.roll20.net/browse/set/1830/jans-token-pack-8-underdark-2) -
+[Creatures 1](https://marketplace.roll20.net/browse/set/1830/jans-token-pack-8-underdark-2) -$5.49
 
-[Creatures 1](https://marketplace.roll20.net/browse/set/1814/devin-token-pack-91-heroic-characters-17) -
+[Devin Token Pack 91 - Heroic Characters 17](https://marketplace.roll20.net/browse/set/1814/devin-token-pack-91-heroic-characters-17) - $4.99
 
-[Creatures 1](https://marketplace.roll20.net/browse/set/1807/darkwoulfes-token-pack-vol38-goblins-galore) - 
+[Darkwoulfe's Token Pack Vol38 - Goblins Galore](https://marketplace.roll20.net/browse/set/1807/darkwoulfes-token-pack-vol38-goblins-galore) - $5.99
 
-[Creatures 1](https://marketplace.roll20.net/browse/set/1803/boss-monster-token-set-9) - 
+[Boss Monster Token Set 9](https://marketplace.roll20.net/browse/set/1803/boss-monster-token-set-9) - 
 
 [Creatures 1](https://marketplace.roll20.net/browse/set/1790/jans-token-pack-7-underdark-1) - 
