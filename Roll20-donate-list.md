@@ -35,8 +35,7 @@ $19.95
 
 [Boss Monster Token Set 10](https://marketplace.roll20.net/browse/set/1857/boss-monster-token-set-10) - $4.99
 
-[Creatures 1](https://marketplace.roll20.net/browse/set/1830/jans-token-pack-8-underdark-2) - Jans Token Pack 8 - Underdark 
- $5.49
+[Jans Token Pack 8 - Underdark ](https://marketplace.roll20.net/browse/set/1830/jans-token-pack-8-underdark-2) -  $5.49
 
 [Devin Token Pack 91 - Heroic Characters 17](https://marketplace.roll20.net/browse/set/1814/devin-token-pack-91-heroic-characters-17) - $4.99
 
