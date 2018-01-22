@@ -25,13 +25,13 @@ $19.95
 
 [Fantasy Tokens Set 6, Tribal Characters](https://marketplace.roll20.net/browse/set/2066/fantastic-knights) - $5.99
 
-[Creatures of the Jungle Set 2](https://marketplace.roll20.net/browse/set/2021/creatures-of-the-jungle-set-2) - 
+[Creatures of the Jungle Set 2](https://marketplace.roll20.net/browse/set/2021/creatures-of-the-jungle-set-2) - $4.99
 
-[Creatures 1](https://marketplace.roll20.net/browse/set/2013/devils-of-the-9-hells-pack-2) - 
+[Devils of the 9 Hells - Pack 2](https://marketplace.roll20.net/browse/set/2013/devils-of-the-9-hells-pack-2) - $5.99
 
-[Creatures of the Jungle Set 1](https://marketplace.roll20.net/browse/set/1971/creatures-of-the-jungle-set-1) -
+[Creatures of the Jungle Set 1](https://marketplace.roll20.net/browse/set/1971/creatures-of-the-jungle-set-1) -$4.99
 
-[Creatures 1](https://marketplace.roll20.net/browse/set/1863/transportaton-sensations-sky-ships) - 
+[Transportaton Sensations Sky Ships](https://marketplace.roll20.net/browse/set/1863/transportaton-sensations-sky-ships) - $4.99
 
 [Boss Monster Token Set 10](https://marketplace.roll20.net/browse/set/1857/boss-monster-token-set-10) - $4.99
 
