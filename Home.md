@@ -77,10 +77,30 @@ Magic Items - 🚫Staff of Power ([OGL]() ||| [Shaped]() ), 🚫Robe of Archimag
 ***
 ОГЛАВЛЕНИЕ
 
-[]()
-[]()
-[]()
-[]()
-[]()
 
+### Общие руководства
+
+* [Руководство по макросам для игроков](https://github.com/palikhov/palant_roll20_setup/wiki/11.-Руководство-по-макросам-для-игроков)
+* [Roll templates Шаблоны бросков](https://github.com/palikhov/palant_roll20_setup/wiki/12.-Roll-templates---Шаблоны-бросков)
+* [Советы по поводу настройки бросков костей в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Советы-по-поводу-настройки-бросков-костей-в-Roll20)
+* [Token Actions - Действия токена](https://github.com/palikhov/palant_roll20_setup/wiki/13.-Token-Actions---Действия-токена)
+
+### Библиотека макросов и скриптов
+
+* [Используемые макросы](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы)
+* [API скрипты](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts)
+
+### Лист персонажа Shaped 
+
+* [Руководство мастера по настройке Roll20 с использованием листа персонажа Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/03.-Пошаговое-руководство-для-ДМ-а-по-настройке-ROLL20-(Shaped))
+* [Руководство игрока по использованию листа персонажа Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/04.-Пошаговое-руководство-для-игроков-(Shaped))
+* [Особенности заполнения листа персонажа Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/05.-Особенности-заполнения-листа-персонажа-5eShaped)
+
+### Лист персонажа OGL
+* [Руководство мастера по настройке Roll20 с использованием листа персонажа 5e OGL Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/07.-Пошаговое-руководство-для-ДМ-а-по-настройке-ROLL20-(5e-OGL-Roll20))
+* [Руководство для игроков OGL](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL)
+
+### Прочее
+* [Использование Журнала (Journal) в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/08.-Использование-Журнала-(Journal)-в-Roll20)
+* [Изменение внешнего вида Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/09.-Изменение-внешнего-вида-Roll20-с-использованием-Stylish-или-Freestyler)
 
