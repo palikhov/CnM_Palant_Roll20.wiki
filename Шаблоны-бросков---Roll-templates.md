@@ -35,24 +35,26 @@
 
 ## Где я могу использовать шаблоны бросков?
 
-You can use a Roll Template in general messages (without a command like "/desc" or "/emote") and whispers. You can't use roll templates with the "/roll" command; instead, Roll Templates are meant to be used with inline rolls. As long as they use inline rolls, you can use Roll Templates with macros, Character Abilities, and sheet authors can use them inside of their Roll Buttons on sheets.
+Вы можете использовать шаблоны бросков в общих сообщениях (без команд типа "/desc" или "/emote") и в шепотах. Вы не можете использовать шаблоны бросков в команде "/roll" ; вместо этого, подразумевается использование шаблонов бросков (Roll Templates)  с вычисляемыми бросками (inline rolls). Пока шаблоны бросков используют вычисляемые броски (inline rolls),  вы можете использовать их(Roll Templates) с макросами, способностями персонажа (Character Abilities) и авторы листов персонажа могут использовать их в кнопках бросков на листах персонажа.
 
 
 ## Встроенные шаблоны бросков
 
-The following roll templates are built-in to Roll20 and can be used in any game.
+Следующий шаблон бросков встроен в Roll20 и может быть использован в любой игре.
 
 **Default**
 
-To use the default template, use "&{template:default}".
-Property 	Expected Value
-name 	The name of the roll, shown in the header of the roll listing
+Чтобы использовать шаблон по умолчанию, используйте "&{template:default}".
+Свойство      Значение
+имя 	Имя броска, показанное в заголовке  броска
 
-The default template is special, and will list out whatever argument you give it in a table. So for example, you could do the following:
+Базовый шаблон является особенным и будет показывать все аргументы которые вы ему даете в виде таблицы. Например, вы можете сделать следующее 
 
 ```
 &{template:default} {{name=Test Attack}} {{attack=[[1d20]]}} {{note= This is some note content}} {{Saving Throw= vs Will}}
 ```
+
+И результат будет ниже
 
 ![Roll template default example2](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-Roll_template_default_example-02.JPG)
 
