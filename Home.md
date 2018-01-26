@@ -77,6 +77,7 @@ Magic Items - 🚫Staff of Power ([OGL]() ||| [Shaped]() ), 🚫Robe of Archimag
 ***
 ОГЛАВЛЕНИЕ
 
+### [FAQ](https://github.com/palikhov/palant_roll20_setup/wiki/FAQ)
 
 ### Общие руководства
 
