@@ -2,7 +2,7 @@
 ***
 ### [DONATE](https://github.com/palikhov/palant_roll20_setup/wiki/Donate)
 ***
-❎️⛏[Руководство по макросам для игроков](https://github.com/palikhov/palant_roll20_setup/wiki/11.-Руководство-по-макросам-для-игроков)
+❎️⛏[Руководство по макросам для игроков](https://github.com/palikho/palant_roll20_setup/wiki/Руководство-по-макросам-для-игроков)
 
 ❎️⛏[Roll templates](https://github.com/palikhov/palant_roll20_setup/wiki/Шаблоны-бросков---Roll-templates)
 
