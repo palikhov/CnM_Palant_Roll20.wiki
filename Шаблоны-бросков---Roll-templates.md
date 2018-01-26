@@ -12,11 +12,11 @@
 
 ## Использование шаблонов бросков
 
-If you're using a Character Sheet, there's a really good chance you'll use a Roll Template just by clicking the roll button on the sheet, or by calling a sheet roll in a macro or ability. You don't have to do anything extra to do this, it's already set up for you in advance by the sheet author.
+Если вы используете лист персонажа, скорее всего он уже использует свой шаблон бросков, который будет виден после нажатия кнопки бросков на листе или вызове макроса или способности. Вам не нужно ничего дополнительно с этим делать - это уже установлено для вас автором листа персонажа.
 
-If you're interested in using Roll Templates in your own custom macros or creating your own custom templates, read on further.
+Если же вы заинтересованы в использовании Шаблона бросков для собственных макросов или создании собственного шаблона читайте далее.
 
-Using a roll template is very easy. Just include a special flag in your chat message which tells Roll20 that you want to use a Roll Template, and then provide all of the data that you want to include. Here's an example that uses the "default" template (which all games have access to, regardless of the game system or character sheet you are using):
+Использование шаблона бросков абсолютно не сложно. Просто включите специальный параметр в вашем сообщении в чате который скажет Roll20 что вы хотите использовать шаблон бросков и потом предоставьте всю информацию которую вы хотите использовать. Ниже приведен пример, который использует шаблон бросков по умолчанию ("default") (к которому имеют доступ все игры вне зависимости от выбранного листа персонажа).:
 
 ```
 &{template:default} {{name=Test Attack}} {{attack=[[1d20]]}} {{damage=[[2d6]]}}
@@ -25,9 +25,9 @@ Using a roll template is very easy. Just include a special flag in your chat mes
 
 
 
-The &{template:<template_name>} is the part that tells the system to use a Roll Template, and specifies the name of the template you want to use. Then you just provide all the data for the template in the format {{<propertyname>= <value>}}. The "propertyname" that you should use depends on the template -- the Character Sheet documentation should let you know what's available, and we've provided documentation on all of the built-in templates below. "Value" can be either text or an inline roll, including macros, abilities, etc. Note that if you use a macro or ability, it must be an inline roll, not a "/roll" command.
+Часть **&{template:<template_name>}** это часть которая указывает системе использовать шаблон бросков и определяет имя шаблона бросков для использования. После этого вы предоставляете все необходимые данные для шаблона в формате **{{<propertyname>= <value>}}**. Имя свойства "propertyname" которое вы определяете в шаблоне скорее всего определено в документации листа персонажа и ниже предоставлена информация о встроенных шаблонах. "Value"  может быть или константой, значением или вычисляемым броском, включая макросы, способности и т.п. Заметьте, что если вы используете вызов макроса, то необходимо использовать вычисляемый бросок а не  формат  "/roll".
 
-Here's an example that uses a "%{Character|attack}" ability:
+Ниже приведен пример который использует способность "%{Character|attack}":
 
 ```
 &{template:default} {{name=Test With Ability}} {{attack= %{Character_Name|attack} }} {{damage= #damagemacro }}
