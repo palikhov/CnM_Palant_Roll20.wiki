@@ -2,6 +2,8 @@
 ***
 ### [DONATE](https://github.com/palikhov/palant_roll20_setup/wiki/Donate)
 ***
+### [С чего начать](https://github.com/palikhov/palant_roll20_setup/wiki/Краткий-путеводитель)
+***
 #### ❎️⛏[Руководство по макросам для игроков](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-по-макросам-для-игроков)
 
 #### ❎️⛏[Roll templates](https://github.com/palikhov/palant_roll20_setup/wiki/Шаблоны-бросков---Roll-templates)
