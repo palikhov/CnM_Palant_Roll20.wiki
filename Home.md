@@ -11,15 +11,11 @@
 ***
 Ближайшие планы
 
-[GMUtils](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#gmutils)
+1. Руководство ДМ-а OGL
 
-[Заполнение листа персонажа Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/05.-Особенности-заполнения-листа-персонажа-5eShaped)
+2. Руководство игрока OGL
 
-[Альфа версия руководства ДМ-а для 5e OGL Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/07.-Пошаговое-руководство-для-ДМ-а-по-настройке-ROLL20-(5e-OGL-Roll20))
-
-[Альфа версия руководства игрока для 5e OGL Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL)
-
-[Функционал пользовательских скриптов](https://github.com/palikhov/palant_roll20_setup/wiki/Использование-скрипта-5etools)
+3. Перевод основных статей.
 
 ***
 
