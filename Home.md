@@ -77,7 +77,7 @@ Magic Items - 🚫Staff of Power ([OGL]() ||| [Shaped]() ), 🚫Robe of Archimag
 
 ### Общие руководства
 
-* [Руководство по макросам для игроков](https://github.com/palikhov/palant_roll20_setup/wiki/11.-Руководство-по-макросам-для-игроков)
+* [Руководство по макросам для игроков](https://github.com/palikho/palant_roll20_setup/wiki/Руководство-по-макросам-для-игроков)
 * [Roll templates Шаблоны бросков](https://github.com/palikhov/palant_roll20_setup/wiki/12.-Roll-templates---Шаблоны-бросков)
 * [Советы по поводу настройки бросков костей в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Советы-по-поводу-настройки-бросков-костей-в-Roll20)
 * [Token Actions - Действия токена](https://github.com/palikhov/palant_roll20_setup/wiki/13.-Token-Actions---Действия-токена)
