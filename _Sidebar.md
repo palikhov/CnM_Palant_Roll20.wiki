@@ -38,6 +38,10 @@
 
 #### ❌❎️[Изменение внешнего вида Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/09.-Изменение-внешнего-вида-Roll20-с-использованием-Stylish-или-Freestyler)
 
+#### [Полезные приемы](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-приемы)
+
+#### [Полезные приемы](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-приемы)
+
 ***
 
 ## Excel Companions
