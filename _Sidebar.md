@@ -2,11 +2,11 @@
 ***
 ### [DONATE](https://github.com/palikhov/palant_roll20_setup/wiki/Donate)
 ***
-❎️⛏[Руководство по макросам для игроков](https://github.com/palikho/palant_roll20_setup/wiki/Руководство-по-макросам-для-игроков)
+#### ❎️⛏[Руководство по макросам для игроков](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-по-макросам-для-игроков)
 
-❎️⛏[Roll templates](https://github.com/palikhov/palant_roll20_setup/wiki/Шаблоны-бросков---Roll-templates)
+#### ❎️⛏[Roll templates](https://github.com/palikhov/palant_roll20_setup/wiki/Шаблоны-бросков---Roll-templates)
 
-❎️⛏[Token actions](https://github.com/palikhov/palant_roll20_setup/wiki/13.-Token-Actions---Действия-токена)
+#### ❎️⛏[Token actions](https://github.com/palikhov/palant_roll20_setup/wiki/13.-Token-Actions---Действия-токена)
 
 ***
 #### 📥[Скачать Руководство по Roll20 для начинающих](https://github.com/palikhov/palant_roll20_setup/raw/master/Roll20%20guide%20by%20Basil.pdf)
