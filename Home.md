@@ -3,6 +3,10 @@
 >Это небольшая вики по организации игр по D&D 5e с использованием Roll20 как основного VTT (Virtual TableTop)
 
 ***
+
+!Новое. [Токен и его настройка](https://github.com/palikhov/palant_roll20_setup/wiki/Токен-и-его-настройка)
+
+***
 Ближайшие планы
 
 [GMUtils](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#gmutils)
