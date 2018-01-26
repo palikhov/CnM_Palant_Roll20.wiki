@@ -104,3 +104,11 @@ Magic Items - 🚫Staff of Power ([OGL]() ||| [Shaped]() ), 🚫Robe of Archimag
 * [Использование Журнала (Journal) в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/08.-Использование-Журнала-(Journal)-в-Roll20)
 * [Изменение внешнего вида Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/09.-Изменение-внешнего-вида-Roll20-с-использованием-Stylish-или-Freestyler)
 
+### Дополнения Excel Companion
+
+* [R20 NPC Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-NPC-Directory-Excel-Companion)
+* [R20 Features Shaped Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Excel-Companion-to-Shaped)
+* [R20 Tables Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-Rollable-Tables-Import-Excel-Companion)
+
+### Полезные ссылки
+
