@@ -4,7 +4,7 @@
 ***
 ❎️⛏[Руководство по макросам для игроков](https://github.com/palikhov/palant_roll20_setup/wiki/11.-Руководство-по-макросам-для-игроков)
 
-❎️⛏[Roll templates](https://github.com/palikhov/palant_roll20_setup/wiki/12.-Roll-templates---Шаблоны-бросков)
+❎️⛏[Roll templates](https://github.com/palikhov/palant_roll20_setup/wiki/Шаблоны-бросков---Roll-templates)
 
 ❎️⛏[Token actions](https://github.com/palikhov/palant_roll20_setup/wiki/13.-Token-Actions---Действия-токена)
 
