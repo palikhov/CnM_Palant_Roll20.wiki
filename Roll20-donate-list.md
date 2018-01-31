@@ -23,6 +23,7 @@ $19.95
 
 ## Дешевые дополнения - как раз донат за одну четырех часовую игру 
 
+### Первоочередное
 
 Модуль с токенами, можно скачать, [Creatures of the Jungle Set 3](https://marketplace.roll20.net/browse/set/2208/creatures-of-the-jungle-set-3) - $4.99
 
@@ -30,13 +31,23 @@ $19.95
 
 Модуль с токенами, можно скачать, [Creatures of the Jungle Set 1](https://marketplace.roll20.net/browse/set/1971/creatures-of-the-jungle-set-1) -$4.99
 
-[Boss Monster Token Set 10](https://marketplace.roll20.net/browse/set/1857/boss-monster-token-set-10) - $4.99
+Модуль с токенами, можно скачать, [Boss Monster Token Set 10](https://marketplace.roll20.net/browse/set/1857/boss-monster-token-set-10) - $4.99
 
-[Boss Monster Token Set 9](https://marketplace.roll20.net/browse/set/1803/boss-monster-token-set-9) - $4.99
+Модуль с токенами, можно скачать, [Boss Monster Token Set 9](https://marketplace.roll20.net/browse/set/1803/boss-monster-token-set-9) - $4.99
 
-[Jans Token Pack 8 - Underdark ](https://marketplace.roll20.net/browse/set/1830/jans-token-pack-8-underdark-2) -  $5.49
+***
 
-[Jans Token Pack 7 - Underdark 1 ](https://marketplace.roll20.net/browse/set/1790/jans-token-pack-7-underdark-1) - $5.99
+### Во вторую очередь
+
+https://marketplace.roll20.net/browse/set/2079/vile-tiles-steam-works
+
+https://marketplace.roll20.net/browse/set/1788/vile-tiles-dungeon-mapper-3
+
+***
+
+Модуль с токенами, можно скачать, актуально для OotA [Jans Token Pack 8 - Underdark ](https://marketplace.roll20.net/browse/set/1830/jans-token-pack-8-underdark-2) -  $5.49
+
+Модуль с токенами, можно скачать, актуально для OotA  [Jans Token Pack 7 - Underdark 1 ](https://marketplace.roll20.net/browse/set/1790/jans-token-pack-7-underdark-1) - $5.99
 
 [Fantasy Tokens Set 6, Tribal Characters](https://marketplace.roll20.net/browse/set/2203/fantasy-tokens-set-6-tribal-characters) - $5.99
 
@@ -97,6 +108,3 @@ https://marketplace.roll20.net/browse/set/1448/land-of-the-giants-set-1
 
 https://marketplace.roll20.net/browse/set/2113/hassle-free-castles-small-keeps
 
-https://marketplace.roll20.net/browse/set/2079/vile-tiles-steam-works
-
-https://marketplace.roll20.net/browse/set/1788/vile-tiles-dungeon-mapper-3
