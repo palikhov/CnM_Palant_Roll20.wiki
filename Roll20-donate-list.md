@@ -1,29 +1,34 @@
-[Curse of Strahd](https://marketplace.roll20.net/browse/module/47/curse-of-strahd) - $49.95
+## Долгосрочные приобретения
 
-[Starter Set](https://marketplace.roll20.net/browse/module/24/lost-mine-of-phandelver) - $19.99
+кампания, нельзя скачать, можно создать отдельную игру [Curse of Strahd](https://marketplace.roll20.net/browse/module/47/curse-of-strahd) - $49.95
 
-[Ravenloft](https://marketplace.roll20.net/browse/gameaddon/201/castle-ravenloft-map-pack) - $14.99
+кампания, нельзя скачать, можно создать отдельную игру [Starter Set](https://marketplace.roll20.net/browse/module/24/lost-mine-of-phandelver) - $19.99
 
-[Dungeon Tiles 1](https://marketplace.roll20.net/browse/gameaddon/235/dungeon-tiles-reincarnated-wilderness-maps) - 
+дополнение, нельзя скачать [Ravenloft](https://marketplace.roll20.net/browse/gameaddon/201/castle-ravenloft-map-pack) - $14.99
+
+дополнение, нельзя скачать [Dungeon Tiles 1](https://marketplace.roll20.net/browse/gameaddon/235/dungeon-tiles-reincarnated-wilderness-maps) - 
 $19.95
 
-[Dungeon Tiles 2](https://marketplace.roll20.net/browse/gameaddon/234/dungeon-tiles-reincarnated-dungeon-maps)- 
+дополнение, нельзя скачать [Dungeon Tiles 2](https://marketplace.roll20.net/browse/gameaddon/234/dungeon-tiles-reincarnated-dungeon-maps)- 
 $19.95
 
-[Dungeon Tiles 3](https://marketplace.roll20.net/browse/gameaddon/233/dungeon-tiles-reincarnated-city-maps)- 
+дополнение, нельзя скачать[Dungeon Tiles 3](https://marketplace.roll20.net/browse/gameaddon/233/dungeon-tiles-reincarnated-city-maps)- 
 $19.95
 
-[Monster Manual](https://marketplace.roll20.net/browse/bundle/3/monster-manual) - $49.95
+расширение компендиума, нельзя скачать [Monster Manual](https://marketplace.roll20.net/browse/bundle/3/monster-manual) - $49.95
 
-[Volo guide to monsters](https://marketplace.roll20.net/browse/bundle/2/volos-guide-to-monsters) - $49.95
+расширение компендиума, нельзя скачать [Volo guide to monsters](https://marketplace.roll20.net/browse/bundle/2/volos-guide-to-monsters) - $49.95
 
 ***
 
-[Creatures of the Jungle Set 3](https://marketplace.roll20.net/browse/set/2208/creatures-of-the-jungle-set-3) - $4.99
+## Дешевые дополнения - как раз донат за одну четырех часовую игру 
 
-[Creatures of the Jungle Set 2](https://marketplace.roll20.net/browse/set/2021/creatures-of-the-jungle-set-2) - $4.99
 
-[Creatures of the Jungle Set 1](https://marketplace.roll20.net/browse/set/1971/creatures-of-the-jungle-set-1) -$4.99
+Модуль с токенами, можно скачать, [Creatures of the Jungle Set 3](https://marketplace.roll20.net/browse/set/2208/creatures-of-the-jungle-set-3) - $4.99
+
+Модуль с токенами, можно скачать, [Creatures of the Jungle Set 2](https://marketplace.roll20.net/browse/set/2021/creatures-of-the-jungle-set-2) - $4.99
+
+Модуль с токенами, можно скачать, [Creatures of the Jungle Set 1](https://marketplace.roll20.net/browse/set/1971/creatures-of-the-jungle-set-1) -$4.99
 
 [Boss Monster Token Set 10](https://marketplace.roll20.net/browse/set/1857/boss-monster-token-set-10) - $4.99
 
