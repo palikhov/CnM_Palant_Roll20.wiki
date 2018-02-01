@@ -11,3 +11,8 @@
 ### Создание расовых трейтов
 
 ### Создание бэкграундовых фич  
+
+
+***
+
+Также вас может заинтересовать - [Roll20 Soundboard Excel Companion]() | [Roll20 NPC Directory Excel Companion]() | [Roll20 Rollable Tables Export Import Excel Companion]()
