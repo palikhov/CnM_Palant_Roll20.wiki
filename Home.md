@@ -23,17 +23,27 @@
 
 ### 🚫Примеры по заполнению листа персонажа
 
-🚫Fighter Battlemaster ([OGL]() ||| [Shaped]() )
+🚫Fighter Battlemaster ([OGL]() ||| [Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/05.-Особенности-заполнения-листа-персонажа-5eShaped#fighter) )
 
-🚫Rogue ([OGL]() ||| [Shaped]() )
+🚫Rogue ([OGL]() ||| [Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/05.-Особенности-заполнения-листа-персонажа-5eShaped#rogue) 
 
-🚫Monk ([OGL]() ||| [Shaped]() )
+🚫Monk ([OGL]() ||| [Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/05.-Особенности-заполнения-листа-персонажа-5eShaped#monk) )
 
-🚫Cleric 8 / Paladin 12 ([OGL]() ||| [Shaped]() )
+🚫Cleric 8 / Paladin 12 ([OGL]() ||| [Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/05.-Особенности-заполнения-листа-персонажа-5eShaped#%D0%9F%D0%B0%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD) )
+
+🚫Ranger [Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/05.-Особенности-заполнения-листа-персонажа-5eShaped#ranger)
 
 🚫Sorcerer  ([OGL]() ||| [Shaped]() )
 
-Magic Items - 🚫Staff of Power ([OGL]() ||| [Shaped]() ), 🚫Robe of Archimage ([OGL]() ||| [Shaped]() ), 🚫Rod of Pact Keeper ([OGL]() ||| [Shaped]() ), 🚫Sunblade ([OGL]() ||| [Shaped]() )
+Magic Items  
+
+🚫Staff of Power [OGL]() ||| [Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/04.-Пошаговое-руководство-для-игроков-(Shaped)#staff-of-power) 
+
+🚫Robe of Archimage [OGL]() ||| [Shaped]() 
+
+🚫Rod of Pact Keeper ([OGL]() ||| [Shaped]() 
+
+🚫Sunblade ([OGL]() ||| [Shaped]() 
 
 
 
