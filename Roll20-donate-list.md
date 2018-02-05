@@ -1,24 +1,3 @@
-## Долгосрочные приобретения
-
-кампания, нельзя скачать, можно создать отдельную игру [Curse of Strahd](https://marketplace.roll20.net/browse/module/47/curse-of-strahd) - $49.95
-
-кампания, нельзя скачать, можно создать отдельную игру [Starter Set](https://marketplace.roll20.net/browse/module/24/lost-mine-of-phandelver) - $19.99
-
-Спасибо Владимиру aka Shervo. ~~дополнение, нельзя скачать [Ravenloft](https://marketplace.roll20.net/browse/gameaddon/201/castle-ravenloft-map-pack) - $14.99~~
-
-дополнение, нельзя скачать [Dungeon Tiles 1](https://marketplace.roll20.net/browse/gameaddon/235/dungeon-tiles-reincarnated-wilderness-maps) - 
-$19.95
-
-дополнение, нельзя скачать [Dungeon Tiles 2](https://marketplace.roll20.net/browse/gameaddon/234/dungeon-tiles-reincarnated-dungeon-maps)- 
-$19.95
-
-дополнение, нельзя скачать[Dungeon Tiles 3](https://marketplace.roll20.net/browse/gameaddon/233/dungeon-tiles-reincarnated-city-maps)- 
-$19.95
-
-расширение компендиума, нельзя скачать [Monster Manual](https://marketplace.roll20.net/browse/bundle/3/monster-manual) - $49.95
-
-расширение компендиума, нельзя скачать [Volo guide to monsters](https://marketplace.roll20.net/browse/bundle/2/volos-guide-to-monsters) - $49.95
-
 ***
 
 ## Дешевые дополнения - как раз донат за одну четырех часовую игру 
@@ -108,3 +87,24 @@ https://marketplace.roll20.net/browse/set/1448/land-of-the-giants-set-1
 
 https://marketplace.roll20.net/browse/set/2113/hassle-free-castles-small-keeps
 
+***
+## Долгосрочные приобретения
+
+кампания, нельзя скачать, можно создать отдельную игру [Curse of Strahd](https://marketplace.roll20.net/browse/module/47/curse-of-strahd) - $49.95
+
+кампания, нельзя скачать, можно создать отдельную игру [Starter Set](https://marketplace.roll20.net/browse/module/24/lost-mine-of-phandelver) - $19.99
+
+Спасибо Владимиру aka Shervo. ~~дополнение, нельзя скачать [Ravenloft](https://marketplace.roll20.net/browse/gameaddon/201/castle-ravenloft-map-pack) - $14.99~~
+
+дополнение, нельзя скачать [Dungeon Tiles 1](https://marketplace.roll20.net/browse/gameaddon/235/dungeon-tiles-reincarnated-wilderness-maps) - 
+$19.95
+
+дополнение, нельзя скачать [Dungeon Tiles 2](https://marketplace.roll20.net/browse/gameaddon/234/dungeon-tiles-reincarnated-dungeon-maps)- 
+$19.95
+
+дополнение, нельзя скачать[Dungeon Tiles 3](https://marketplace.roll20.net/browse/gameaddon/233/dungeon-tiles-reincarnated-city-maps)- 
+$19.95
+
+расширение компендиума, нельзя скачать [Monster Manual](https://marketplace.roll20.net/browse/bundle/3/monster-manual) - $49.95
+
+расширение компендиума, нельзя скачать [Volo guide to monsters](https://marketplace.roll20.net/browse/bundle/2/volos-guide-to-monsters) - $49.95
