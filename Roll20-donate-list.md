@@ -4,7 +4,7 @@
 
 кампания, нельзя скачать, можно создать отдельную игру [Starter Set](https://marketplace.roll20.net/browse/module/24/lost-mine-of-phandelver) - $19.99
 
-дополнение, нельзя скачать [Ravenloft](https://marketplace.roll20.net/browse/gameaddon/201/castle-ravenloft-map-pack) - $14.99
+Спасибо Владимиру aka Shervo. ~~дополнение, нельзя скачать [Ravenloft](https://marketplace.roll20.net/browse/gameaddon/201/castle-ravenloft-map-pack) - $14.99~~
 
 дополнение, нельзя скачать [Dungeon Tiles 1](https://marketplace.roll20.net/browse/gameaddon/235/dungeon-tiles-reincarnated-wilderness-maps) - 
 $19.95
