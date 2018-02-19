@@ -7,6 +7,21 @@
 
 **НЕОБХОДИМЫЙ СКРИПТ**: 🌎[СhatSetAttr](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#chatsetattr)
 
+### Замены символов
+
+```""``` -> ```\n```
+
+```;``` ->
+
+```,``` ->
+
+```(``` ->
+
+```)``` ->
+
+
+
+
 ## Class Features
 
 ![Class features importing to character sheet](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/IMG_CLASS_FEATURES_IMPORT01.png)
