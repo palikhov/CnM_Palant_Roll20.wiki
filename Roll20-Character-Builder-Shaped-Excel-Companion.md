@@ -24,6 +24,10 @@
 
 ## Class Features
 
+Первая часть утилиты генерирует код макросов для импорта классовых особенностей архетипов, а также дополнительных свойств классов, таких как - инвокации, метамагии, маневры и т.д.
+
+
+
 ![Class features importing to character sheet](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/IMG_CLASS_FEATURES_IMPORT01.png)
 
 
@@ -558,6 +562,8 @@
 
 ## Feats
 
+Вторая часть утилиты создает макрос для добавления в лист персонажа фит.
+
 ```
 [Actor](!setattr {{
 --sel
@@ -569,22 +575,22 @@
 
 ## Racial Features and Traits
 
+В разработке
+
+~~Следующая часть  работает с расовыми трейтами (аналогично классовым свойствам).~~
+
 ## Backgrond Features 
+
+В разработке
+
+~~И последнее применение утилиты - добавление бэкграундовых свойств.~~
 
 ## Links
 Based on [Character Class Builder Macro for Shaped](https://app.roll20.net/forum/post/5806244/character-class-builder-macro-for-shaped-d-and-d-5e/?pageforid=5806244#post-5806244)
 
-[Download Excel Companion to Shaped  v.0.5.0beta](https://github.com/palikhov/palant_roll20_setup/raw/master/ExcelShapedCompanion_v_0_5_0.xlsx)
-
-### Создание классовых и суб-классовых свойств
-
-### Создание фит
-
-### Создание расовых трейтов
-
-### Создание бэкграундовых фич  
+[Download Excel Companion to Shaped  v.0.6.0beta](https://github.com/palikhov/palant_roll20_setup/raw/master/xlsx/Roll20%20ExcelShapedCompanion_v_0_6_0.xlsx)
 
 
 ***
 
-Также вас может заинтересовать - [Roll20 Soundboard Excel Companion]() | [Roll20 NPC Directory Excel Companion]() | [Roll20 Rollable Tables Export Import Excel Companion]()
+Также вас может заинтересовать - [Roll20 Soundboard Excel Companion]() | [Roll20 NPC Directory Excel Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-NPC-Directory-Excel-Companion) | [Roll20 Rollable Tables Export Import Excel Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-Rollable-Tables-Import-Excel-Companion)
