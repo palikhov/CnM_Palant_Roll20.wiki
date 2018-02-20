@@ -60,6 +60,8 @@
 
 ### ❌❎️[R20 Tables Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-Rollable-Tables-Import-Excel-Companion)
 
+### ❌❎️[R20 Shaped Spellbook Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Shaped-Spellbook-Manager-Excel-Companion)
+
 
 ***
 ## 🚫ENGLISH VERSION
