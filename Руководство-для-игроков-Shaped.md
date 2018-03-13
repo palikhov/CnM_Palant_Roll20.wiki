@@ -213,7 +213,7 @@ Automatically expend spell resources - **обязательно должно б�
 
 ![shaped-default-macro](https://github.com/palikhov/palant_roll20_setup/blob/master/img-shaped-sheet-ready-to-use-macros-01.png)
 
-## Описание макросов
+## Описание базовых макросов
 
 Далее рассмотрим все макросы, которые "расшарены" для игроков и позволяют вообще не открывать лист персонажа.
 
@@ -245,7 +245,7 @@ Automatically expend spell resources - **обязательно должно б�
 
 🔯 - Запуск меню Features&Traits Utilities
 
-### ✳️ PC Utilities
+## ✳️ PC Utilities
 
 Меню с утилитарными функциями для игроков / игровых персонажей. [Макрос PC Utilities]()
 
@@ -267,7 +267,7 @@ Automatically expend spell resources - **обязательно должно б�
 
 ![pcutils](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img-player-utilities01.png)
 
-### ⚙ Player menu
+## ⚙ Player menu
 
 Вызов меню для настройки токена, листа персонажа с помощью встроенных функций скрипта Shaped Script Companion
 
@@ -322,9 +322,11 @@ Remove spells - удаляет все заклинания с листа пер�
 **Long rest** - сделать длинный отдых этим персонажем.
 
 
-### Features&Traits Utilities
+## 🔯Features&Traits Utilities
 
 🔯
+
+Class traits
 
 Feats
 
@@ -334,12 +336,12 @@ Background Features
 
 
 
-### End of Turn - конец хода
+### End of Turn - конец хода (не доделано)
 
 Макрос ⏩️EoT переключает ход в Turn Order-е. Доступен всем игрокам, но не назначен как глобальная кнопка действия токена.
 
 
-### Navigation
+### Navigation (не доделано)
 
 **НЕ ДОДЕЛАНО**
 
@@ -348,11 +350,11 @@ Background Features
 [🗺️ Nav]() 
 
 
-### End of Turn
+### End of Turn (не доделано)
 
 Макрос [⏩️EoT](https://github.com/palikhov/palant_roll20_setup/wiki/01.--❎️⛏Макросы#%EF%B8%8Feot) осуществляет передачу хода в Turn Tracker. Доступен всем игрокам, но не назначен как глобальная кнопка действия токена.
 
-### Создать чистый лист персонажа
+### Создать чистый лист персонажа (не доделано)
 
 Макрос [📄NEW-CHARACTER](https://github.com/palikhov/palant_roll20_setup/wiki/01.--❎️⛏Макросы#new-character) создает чистый лист персонажа для игрока, который его запустил.
 
