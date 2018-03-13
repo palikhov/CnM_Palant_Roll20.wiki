@@ -28,6 +28,8 @@ Third:Yay! You're done!
 
 [OrcPub2]() + [OrcPub2 files]() 
 
+[AL DM Pack](http://www.dmsguild.com/product/208179/DD-Adventurers-League-DM-Pack)
+
 ***
 
 [original on palant roll20 setup](https://github.com/palikhov/palant_roll20_setup/wiki/Utils-Resources-&-Tools)
