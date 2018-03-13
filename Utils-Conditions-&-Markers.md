@@ -1,11 +1,10 @@
-Generic Markers
+# Общие маркеры
 
- advantage
-
+advantage
 
 disadvantage
 
-Conditions
+# Состояния
 
  blinded: They can't see and auto-fail any checks made with sight. Attacks against them have adv, their attacks have disadv.
 
