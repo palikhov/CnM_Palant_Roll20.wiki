@@ -20,7 +20,7 @@
 ***
 
 ## ❎️⛏ Организация кампании с использованием листа персонажа 5e Shaped 
-### [Руководство ДМа](https://github.com/palikhov/palant_roll20_setup/wiki/03.-Пошаговое-руководство-для-ДМ-а-по-настройке-ROLL20-(Shaped))
+### [Руководство ДМа](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-ДМ-а-по-настройке-и-использованию-Roll20-Shaped)
 ### [Руководство для игрока](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped)
 ### [Лист персонажа](https://github.com/palikhov/palant_roll20_setup/wiki/05.-Особенности-заполнения-листа-персонажа-5eShaped)
 ***
