@@ -91,3 +91,8 @@ If you want to move your token bar actions to the macro bar and not have to worr
 * Customizable Roll Listener-- Customizable responses to API or non API chat messages.
 
 * Areas of Effect-- Allows players to place spell FX on the map.
+
+
+***
+
+[original on palant roll20 setup](https://github.com/palikhov/palant_roll20_setup/wiki/Utils-Macros)
