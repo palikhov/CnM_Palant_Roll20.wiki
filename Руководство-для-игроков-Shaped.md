@@ -241,7 +241,7 @@ Automatically expend spell resources - **обязательно должно б�
 
 ⚙ - вызов Player Menu в чат "шепотом" [⚙ Player Menu](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#-player-menu)
 
-ℹ️Sheet - вывод в чат "шепотом" основной информации о листе персонажа, Palant Roll20 setup, ссылки на эту вики [ℹ️ Sheet Info](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#%E2%84%B9%EF%B8%8Finf-sheet-shaped)
+ℹ️ - вывод в чат "шепотом" основной информации о листе персонажа, Palant Roll20 setup, ссылки на эту вики [ℹ️ Sheet Info](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#%E2%84%B9%EF%B8%8Finf-sheet-shaped)
 
 ### 🛠️ PC Utilities
 
