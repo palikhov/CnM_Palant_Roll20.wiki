@@ -129,7 +129,7 @@ Magic Items
 
 [ ] - написать гайд по процедуре обнаружения ловушек
 
-[ ] - archpriest
+[x] - archpriest
 
 [ ] - hexblade warlock
 
