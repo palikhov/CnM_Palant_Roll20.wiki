@@ -116,18 +116,29 @@ Magic Items
 ***
 
 [X] - написать гайд по Identify
+
 [ ] - написать гайд по Alarm
+
 [ ] - написать гайд по Animate Dead
+
 [ ] - написать почему нельзя биндить добрых целестиалов и коатлей в частности.
+
 [X] - написать гайд по False Life
 
 [ ] - написать гайд по тактике dungeon crawling-а / в частности за визарда
+
 [ ] - написать гайд по процедуре обнаружения ловушек
 
 [ ] - archpriest
+
 [ ] - hexblade warlock
+
 [ ] - bladesinger wizard
+
 [ ] - war mage wizard
+
 [ ] - elvish champion archer
+
 [ ] - champion cavalier
+
 [ ] - templar
