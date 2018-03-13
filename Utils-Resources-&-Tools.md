@@ -27,3 +27,7 @@ Third:Yay! You're done!
 [Идеальный персонаж от Goodman Games]()
 
 [OrcPub2]() + [OrcPub2 files]() 
+
+***
+
+[original on palant roll20 setup](https://github.com/palikhov/palant_roll20_setup/wiki/Utils-Resources-&-Tools)
