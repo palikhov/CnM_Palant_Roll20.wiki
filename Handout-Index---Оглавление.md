@@ -65,9 +65,13 @@ Adventuring Gear
 
 Expences
 
+Food, Drink, and Lodging
 
+ABOUT CLOTHES
 
+“Hearth Warm” Clothing
 
+Snow Shoes
 
 ## Лунное море
 
