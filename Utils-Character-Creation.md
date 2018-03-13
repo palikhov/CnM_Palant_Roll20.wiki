@@ -1,5 +1,9 @@
+
+***
+
 DO NOT EDIT THIS CHARACTER. YOU WILL BREAK EVERYTHING.
 
+***
 How To Set Up A Character
 Before following this guide you must understand how to create a character in D&D and the basics of using Roll20!
 I would very strongly prefer that you attempt to create a character on your own using the Shaped Sheet before asking me for help with technical details. I'm 100% happy to help you, but it is much faster and easier to learn and remember things when you discover them on your own than when someone just tells you what to do. I've tried really hard to give you a good start with this guide, however. :) (Note that I will totally help you make a character if you're new!!)
@@ -57,3 +61,7 @@ Drag your finished character onto the "Characters" space on the main page to cre
 
 Macros are a great way to speed up game play, so I've already provided many for you and all you need to do is play around with them to familiarize yourself.
 Special FX are a fun and easy way to add pizzazz to your spells and attacks. You can even very easily make particle effects trigger automatically when you cast a spell!
+
+***
+
+[original on palant roll20 setup](https://github.com/palikhov/palant_roll20_setup/wiki/Utils-Character-Creation)
