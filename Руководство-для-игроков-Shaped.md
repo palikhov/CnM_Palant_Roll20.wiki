@@ -17,8 +17,8 @@
 * [Настройки листа персонажа](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BB%D0%B8%D1%81%D1%82%D0%B0-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0)
 
 3. [Описание макросов](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2)
-* [🛠️ PC Utilities](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%EF%B8%8F-pc-utilities)
-* [⚙ Player menu](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#-player-menu)
+* [✳️Player Utilities](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D1%85-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2)
+* [⚙Player menu](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#-player-menu)
 * [End of Turn - конец хода](https://github.com/palikhov/palant_roll20_setup/wiki/04.-Пошаговое-руководство-для-игроков-(Shaped)#end-of-turn---%D0%BA%D0%BE%D0%BD%D0%B5%D1%86-%D1%85%D0%BE%D0%B4%D0%B0)
 * [Создать чистый лист персонажа](https://github.com/palikhov/palant_roll20_setup/wiki/04.-Пошаговое-руководство-для-игроков-(Shaped)#%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%87%D0%B8%D1%81%D1%82%D1%8B%D0%B9-%D0%BB%D0%B8%D1%81%D1%82-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0)
 * [Использование и оцифровка магических предметов]()
