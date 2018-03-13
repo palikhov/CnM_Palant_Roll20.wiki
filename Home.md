@@ -108,11 +108,11 @@ Magic Items
 
 [ ] - hexblade warlock
 
-[ ] - bladesinger wizard
+[x] - bladesinger wizard
 
 [ ] - war mage wizard
 
-[ ] - elvish champion archer
+[x] - champion archer
 
 [ ] - champion cavalier
 
