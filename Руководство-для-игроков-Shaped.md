@@ -225,7 +225,7 @@ Automatically expend spell resources - **обязательно должно б�
 
 ⚔️ - бросок инициативы за выделенный токен [⚔️ Initiative](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#%EF%B8%8Finit).   
 
-​​​​​​​​​​​​​​​​🏹 - вывод всех опций из раздела **Offense** в чат "шепотом" [🏹 Offense](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#atks)
+🗡 - вывод всех опций из раздела **Offense** в чат "шепотом" [🗡 Offense](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#atks)
 
 ​​​​​​​​​​​​​​​⚗️ - вывод всех опций из раздела **Utility** в чат "шепотом" [⚗️ Utilities](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#%EF%B8%8Futils)
 
@@ -242,6 +242,8 @@ Automatically expend spell resources - **обязательно должно б�
 ⚙ - вызов Player Menu в чат "шепотом" [⚙ Player Menu](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#-player-menu)
 
 ℹ️ - вывод в чат "шепотом" основной информации о листе персонажа, Palant Roll20 setup, ссылки на эту вики [ℹ️ Sheet Info](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#%E2%84%B9%EF%B8%8Finf-sheet-shaped)
+
+🔯 - Запуск меню Features&Traits Utilities
 
 ### 🛠️ PC Utilities
 
@@ -320,6 +322,18 @@ Remove spells - удаляет все заклинания с листа пер�
 **Long rest** - сделать длинный отдых этим персонажем.
 
 
+### Features&Traits Utilities
+
+🔯
+
+Feats
+
+Racial Traits
+
+Background Features
+
+
+
 ### End of Turn - конец хода
 
 Макрос ⏩️EoT переключает ход в Turn Order-е. Доступен всем игрокам, но не назначен как глобальная кнопка действия токена.
@@ -332,6 +346,7 @@ Remove spells - удаляет все заклинания с листа пер�
 Отображение в действиях токена и списке макросов: 🗺️
 
 [🗺️ Nav]() 
+
 
 ### End of Turn
 
