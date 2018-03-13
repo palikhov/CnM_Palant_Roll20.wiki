@@ -233,7 +233,7 @@ Automatically expend spell resources - **обязательно должно б�
 
 🎲 - вывод всех вариантов спас-бросков в чат "шепотом" [🎲 Saves](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#saves)
 
-📙 - вывод информации о заклинаниях в чат "шепотом" [📙 Spells](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#spells)
+📖 - вывод информации о заклинаниях в чат "шепотом" [📖 Spells](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#spells)
 
 📄 - вывод основной информации о персонаже в чат "шепотом" [📄 Character Sheet](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#sheet)
 
@@ -245,11 +245,11 @@ Automatically expend spell resources - **обязательно должно б�
 
 🔯 - Запуск меню Features&Traits Utilities
 
-### 🛠️ PC Utilities
+### ✳️ PC Utilities
 
 Меню с утилитарными функциями для игроков / игровых персонажей. [Макрос PC Utilities]()
 
-Иконка в действиях токена: 🛠️
+Иконка в действиях токена: ✳️
 
 **Whisper to GM** - отправить сообщение "шепотом" мастеру.
 
