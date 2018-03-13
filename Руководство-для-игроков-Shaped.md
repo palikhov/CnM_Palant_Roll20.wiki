@@ -224,6 +224,9 @@ Automatically expend spell resources - **обязательно должно б�
 
 Далее рассмотрим все макросы, которые "расшарены" для игроков и позволяют вообще не открывать лист персонажа.
 
+![shaped default token actions macro bar](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-shaped-macro-bar-token-actions-v090.png)
+
+
 💚 - сделать следующий бросок с преимуществом [💚 Advantage](https://github.com/palikhov/palant_roll20_setup/wiki/01.--❎️⛏Макросы#adv).
 
 💔 - сделать следующий бросок с помехой [💔 Disadvantage](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#dis).
@@ -252,9 +255,11 @@ Automatically expend spell resources - **обязательно должно б�
 
 🔯 - Запуск меню Features&Traits Utilities
 
-## ✳️ PC Utilities
+## ✳️PC Utilities
 
-Меню с утилитарными функциями для игроков / игровых персонажей. [Макрос PC Utilities]()
+Меню с утилитарными функциями для игроков / игровых персонажей. ![Макрос PC Utilities](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-shaped-pc-utilities-v080.png)
+
+[✳️PC Utilities macro]()
 
 Иконка в действиях токена: ✳️
 
@@ -274,13 +279,17 @@ Automatically expend spell resources - **обязательно должно б�
 
 ![pcutils](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img-player-utilities01.png)
 
-## ⚙ Player menu
+## ⚙Player menu
 
 Вызов меню для настройки токена, листа персонажа с помощью встроенных функций скрипта Shaped Script Companion
 
 Иконка в действиях токена: ⚙
 
+![Shaped player menu](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-shaped-player-menu-v080.png)
+
 Макрос данного меню - [Player menu](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#-player-menu) 
+
+
 
 **Import spells** - вызывает меню импорта заклинаний в лист персонажа.
 
