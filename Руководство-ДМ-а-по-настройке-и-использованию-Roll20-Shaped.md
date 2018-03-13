@@ -269,3 +269,7 @@
 ## Настройка внешнего вида 
 
 ![dm-macrobar](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img-dm-macrobar.png)
+
+## ✴️ DM Utilities
+
+
