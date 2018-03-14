@@ -380,6 +380,7 @@ Remove spells - удаляет все заклинания с листа пер�
 
 **Background Features** - пока не работают
 
+Для создания этого меню использовался [R20ShapedExcel Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-Character-Builder-Shaped-Excel-Companion)
 
 ## Вызов меню с AOE эффектами
 
