@@ -1,8 +1,8 @@
-1. [Кратко о нюансах Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9E%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-roll20)
+1. [Кратко о нюансах Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#1%D0%9A%D1%80%D0%B0%D1%82%D0%BA%D0%BE-%D0%BE-%D0%BD%D1%8E%D0%B0%D0%BD%D1%81%D0%B0%D1%85-roll20)
 
-2. [Лист персонажа для D&D5e - Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9B%D0%B8%D1%81%D1%82-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0-%D0%B4%D0%BB%D1%8F-dd5e---shaped)
+2. [Лист персонажа для D&D5e - Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#2%D0%9B%D0%B8%D1%81%D1%82-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0-%D0%B4%D0%BB%D1%8F-dd5e---shaped)
 
-3. [Предустановленные макросы](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B)
+3. [Предустановленные макросы](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#3-%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-%D0%BF%D1%80%D0%B5%D0%B4%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-%D0%B8-%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%B2)
 
 [Базовые макросы](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D1%85-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2)
 * [🔯Features&Traits Utilities](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#featurestraits-utilities)
@@ -235,6 +235,8 @@ Automatically expend spell resources - **обязательно должно б�
 
 ![Предустановленные макросы, выведенные в панель действий токена](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-02.png)
 
+## Предустановленные макросы для персонажей
+
 Далее рассмотрим все макросы, которые "расшарены" для игроков и позволяют вообще не открывать лист персонажа.
 
 💚 - сделать следующий бросок с преимуществом [💚 Advantage](https://github.com/palikhov/palant_roll20_setup/wiki/01.--❎️⛏Макросы#adv).
@@ -266,11 +268,13 @@ Automatically expend spell resources - **обязательно должно б�
 🔯 - Запуск меню Features&Traits Utilities
 
 
+## Создание чистого листа персонажа
+
 Для того чтобы создать нового персонажа выделяем токен Character Creation и нажимаем кнопку "New-Character", после чего вводим имя персонажа
 
 ![Кнопка создать нового персонажа](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-03.png)
 
-⚙Players menu
+## Описание ⚙Players menu
 
 Вызов меню для настройки токена, листа персонажа с помощью встроенных функций скрипта Shaped Script Companion
 
@@ -324,12 +328,12 @@ Remove spells - удаляет все заклинания с листа пер�
 
 **Long rest** - сделать длинный отдых этим персонажем.
 
-## Меню импорта заклинаний
+## Описание меню импорта заклинаний
 
 ![Меню импорта заклинаний](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-14.png)
 
 
-## ✳️PC Utilities
+## Описание ✳️PC Utilities
 
 Следующая кнопка вызывает меню утилит для игрока
 
@@ -353,22 +357,25 @@ Remove spells - удаляет все заклинания с листа пер�
 
 ![pcutils](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img-player-utilities01.png)
 
-## 🔯Features&Traits Utilities
+## Описание 🔯Features&Traits Utilities
 
 Еще одно дополнительное меню служит для быстрого импорта в лист персонажа описания классовых, расовых свойств, особенности предыстории и приобретенных фич.
 
 ![Меню вызова утилиты импорта классовых особенностей, свойств предыстории, расовых особенностей и фич](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-06.png)
 
-Class traits
+**Class traits**
 
-Feats
+**Feats**
 
-Racial Traits
+**Racial Traits** - пока не работают
 
-Background Features
+**Background Features** - пока не работают
 
 
 ## Вызов меню с AOE эффектами
+
+Один из предустановленных скриптов позволяет легко работать с AOE заклинаниями создавая из предсозданных мастером шаблонов нужную форму буквально за пару кликов.
+
 
 ![Меню запуска выбора аое эффекта через основное меню AOE](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-09.png)
 
@@ -376,6 +383,9 @@ Background Features
 ![Различные макросы для вызова AOE effect-ов](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-08.png)
 
 ## Использование скрипта MapChange
+
+Еще один дополнительный скрипт позволяет игрокам перемещаться между страницами в игре.
+
 
 Отображение в действиях токена и списке макросов: 🗺️
 
@@ -385,6 +395,8 @@ Background Features
 
 ## Установка походного порядка в пати с помощью скрипта MarchingOrder
 
+Скрипт MarchingOrder позволяет установить походный порядок и ведомоые токены будут двигаться за ведущим.
+
 ![Стартовое меню скрипта Походного порядка](https://github.com/palikhov/palant_roll20_setup/blob/master/img/img-player-guide-010-11.png)
 
 ![Всплывающее окно выбора цели, за которой будет ходить выбранный токен](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-12.png)
@@ -393,6 +405,7 @@ Background Features
 
 ## Справочная информация о мастерах и ссылки для перехода на полезные ресурсы
 
+Заметка со справочной информацией о мастерах и ссылках на остальные ресурсы..
 
 ![Заметка с информацией о мастерах и основными ссылками](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-07.png)
 
