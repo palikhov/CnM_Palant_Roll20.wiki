@@ -219,9 +219,36 @@ on("change:graphic:bar1_value", function(obj, prev) {
 
 **Ссылки**  [GitHub original](https://github.com/Roll20/roll20-api-scripts/tree/master/AreasOfEffect) ||| [Roll20 forum](https://app.roll20.net/forum/post/4041327/slug%7D) 
 
+### Automatic Death Tracking
+
+[Backup](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/Automatic%20Death%20Tracking.js)
+
+### MessageoftheDay
+
+[Backup](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/MessageoftheDay.js)
+
+### Turn Timer
+
+[Backup](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/turntimer.js)
+
+### Is GM
+
+[Backup](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/isgm.js)
+
+### Apply Damage
+
+[Backup](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/applydamage.js)
+
+### TableExport
+
+[Backup](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/tableexport.js)
+
 ### ***5e OGL NPC Action Damage Autoroller***
+
 https://app.roll20.net/forum/post/5685463/scriptlet-5e-ogl-npc-action-damage-autoroller
+
 ## **Скрипты для OGL**
+
 ### 🌎**5th Edition OGL by Roll20 Companion**
 
 **Описание:** ***The Companion currently supports Ammo Tracking, Automatic NPC Tokens, Automatic Death Save Tracking, and Automatic Spell Slot Tracking.***
