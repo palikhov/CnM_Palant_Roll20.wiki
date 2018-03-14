@@ -1,20 +1,6 @@
 1. [Кратко о нюансах Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9E%D0%B1%D1%89%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-roll20)
 
-* [Общий вид](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9E%D0%B1%D1%89%D0%B8%D0%B9-%D0%B2%D0%B8%D0%B4)
-* [Включение панели макросов и просмотр доступных макросов](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%92%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-%D0%B8-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D1%85-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2)
-* [Компендиум](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9A%D0%BE%D0%BC%D0%BF%D0%B5%D0%BD%D0%B4%D0%B8%D1%83%D0%BC)
-* [Чат, как его вынести в отдельное окно](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%A7%D0%B0%D1%82-%D0%BA%D0%B0%D0%BA-%D0%B5%D0%B3%D0%BE-%D0%B2%D1%8B%D0%BD%D0%B5%D1%81%D1%82%D0%B8-%D0%B2-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE)
-* [Действия токена (https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%94%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0-token-actions)
-* ["Бары" у токена, настройки и "статус маркеры"](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%91%D0%B0%D1%80%D1%8B-%D1%83-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B8-%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%80%D1%8B)
-* [Заметки](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%92%D1%8B%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%87%D0%B0%D1%82%D0%B0-%D0%B8-%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8)
-* [Вынесенные в отдельные окна окна чата и заметки](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%92%D1%8B%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%87%D0%B0%D1%82%D0%B0-%D0%B8-%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8)
-* [Изменение внешнего вида панели макросов](https://github.com/palikhov/palant_roll20_setup/wiki/04.-Пошаговое-руководство-для-игроков-(Shaped)#%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B5%D0%B3%D0%BE-%D0%B2%D0%B8%D0%B4%D0%B0-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2)
-* [Импорт и экспорт персонажей между кампаниями в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%98%D0%BC%D0%BF%D0%BE%D1%80%D1%82-%D0%B8-%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B5%D0%B9)
-
 2. [Лист персонажа для D&D5e - Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9B%D0%B8%D1%81%D1%82-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0-%D0%B4%D0%BB%D1%8F-dd5e---shaped)
-* [Режимы редактирования и чтения](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC%D1%8B-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F)
-* [Использование "модификаторов"](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2)
-* [Настройки листа персонажа](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BB%D0%B8%D1%81%D1%82%D0%B0-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0)
 
 3. [Предустановленные макросы](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B)
 
@@ -42,7 +28,19 @@ Use advanced keyboard shortcuts - включает использование п
 
 Use window popouts for characters - позволяет вынести лист персонажа в другое окно, в частности на второй монитор.
 
-## 1.Кратко о нюансах Roll20
+# 1.Кратко о нюансах Roll20
+
+* [Общий вид](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9E%D0%B1%D1%89%D0%B8%D0%B9-%D0%B2%D0%B8%D0%B4)
+* [Включение панели макросов и просмотр доступных макросов](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%92%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-%D0%B8-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D1%85-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2)
+* [Компендиум](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9A%D0%BE%D0%BC%D0%BF%D0%B5%D0%BD%D0%B4%D0%B8%D1%83%D0%BC)
+* [Чат, как его вынести в отдельное окно](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%A7%D0%B0%D1%82-%D0%BA%D0%B0%D0%BA-%D0%B5%D0%B3%D0%BE-%D0%B2%D1%8B%D0%BD%D0%B5%D1%81%D1%82%D0%B8-%D0%B2-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE)
+* [Действия токена (https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%94%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0-token-actions)
+* ["Бары" у токена, настройки и "статус маркеры"](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%91%D0%B0%D1%80%D1%8B-%D1%83-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B8-%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%80%D1%8B)
+* [Заметки](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%92%D1%8B%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%87%D0%B0%D1%82%D0%B0-%D0%B8-%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8)
+* [Вынесенные в отдельные окна окна чата и заметки](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%92%D1%8B%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%87%D0%B0%D1%82%D0%B0-%D0%B8-%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8)
+* [Изменение внешнего вида панели макросов](https://github.com/palikhov/palant_roll20_setup/wiki/04.-Пошаговое-руководство-для-игроков-(Shaped)#%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B5%D0%B3%D0%BE-%D0%B2%D0%B8%D0%B4%D0%B0-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2)
+* [Импорт и экспорт персонажей между кампаниями в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%98%D0%BC%D0%BF%D0%BE%D1%80%D1%82-%D0%B8-%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B5%D0%B9)
+
 
 ### Общий вид 
 
@@ -130,7 +128,11 @@ Character Vault
 Позволяет любому игроку или GM, включая игроков без подписки, экспортировать символы в эту игру. Игры, созданные пользователями Pro или Plus или играми, основанными на избранных модулях рынка, находятся на этом уровне.
 
 
-## 2.Лист персонажа для D&D5e - Shaped 
+# 2.Лист персонажа для D&D5e - Shaped 
+
+* [Режимы редактирования и чтения](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC%D1%8B-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F)
+* [Использование "модификаторов"](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2)
+* [Настройки листа персонажа](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BB%D0%B8%D1%81%D1%82%D0%B0-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0)
 
 ### Режимы редактирования и чтения
 
