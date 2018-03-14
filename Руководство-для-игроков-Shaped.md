@@ -42,7 +42,7 @@ Use advanced keyboard shortcuts - включает использование п
 
 Use window popouts for characters - позволяет вынести лист персонажа в другое окно, в частности на второй монитор.
 
-## Кратко о нюансах Roll20
+## 1.Кратко о нюансах Roll20
 
 ### Общий вид 
 
@@ -130,7 +130,7 @@ Character Vault
 Позволяет любому игроку или GM, включая игроков без подписки, экспортировать символы в эту игру. Игры, созданные пользователями Pro или Plus или играми, основанными на избранных модулях рынка, находятся на этом уровне.
 
 
-## Лист персонажа для D&D5e - Shaped 
+## 2.Лист персонажа для D&D5e - Shaped 
 
 ### Режимы редактирования и чтения
 
@@ -218,14 +218,22 @@ Automatically expend spell resources - **обязательно должно б�
 ![shaped-default-macro](https://github.com/palikhov/palant_roll20_setup/blob/master/img-shaped-sheet-ready-to-use-macros-01.png)
 
 
-# Предустановленные макросы
+## 3. Руководство по использованию предустановленных макросов и скриптов.
 
-## Описание базовых макросов
+При входе в игру скрипт Message of the Day  выводит следующее сообщение в чат, позволяя игрокам сразу получить подсказку где искать справочную информацию.
+
+![Сообщение при входе в игру](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-00.png)
+
+Если токен игроков был перемещен опять на страницу Start, то следующим что увидит игрок будет размещенные на карте несколько служебных токенов предназначенных облегчить процесс переноса/импорта/экспорта макросов и удобно организовать к ним доступ.
+
+![Организация доступа к предустановленным макросам](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-01.png)
+
+Выбрав персонажа в панели действий токена появляются кнопки вызова предустановленных макросов
+
+
+![Предустановленные макросы, выведенные в панель действий токена](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-02.png)
 
 Далее рассмотрим все макросы, которые "расшарены" для игроков и позволяют вообще не открывать лист персонажа.
-
-![shaped default token actions macro bar](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-shaped-macro-bar-token-actions-v090.png)
-
 
 💚 - сделать следующий бросок с преимуществом [💚 Advantage](https://github.com/palikhov/palant_roll20_setup/wiki/01.--❎️⛏Макросы#adv).
 
@@ -255,41 +263,18 @@ Automatically expend spell resources - **обязательно должно б�
 
 🔯 - Запуск меню Features&Traits Utilities
 
-## ✳️PC Utilities
 
-Меню с утилитарными функциями для игроков / игровых персонажей. ![Макрос PC Utilities](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-shaped-pc-utilities-v080.png)
+Для того чтобы создать нового персонажа выделяем токен Character Creation и нажимаем кнопку "New-Character", после чего вводим имя персонажа
 
-[✳️PC Utilities macro]()
+![Кнопка создать нового персонажа](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-03.png)
 
-Иконка в действиях токена: ✳️
-
-**Whisper to GM** - отправить сообщение "шепотом" мастеру.
-
-**Whisper to Token** - отправить сообщение "шепотом" игроку, который контролирует указанный токен.
-
-**Miscellaneous Roll20 roll** - быстро бросить к20
-
-**Calc** - вызов окна с функцией калькулятора. Просто ввести арифметические операции и нажать "Enter"
-
-**Turn /talktomyself on/off** - в Roll20 есть режим тишины для игрока, который позволяет заниматься отладкой макросов не загромаждая общий чат, который включается и выключается командой /talktomyself. Данная команда позволяет упростить эту операцию
-
-**Post an image (link)** - Вывести в чат изображение с активной ссылкой на изображение. Изображение должно быть в формате gif, png, jpg, jpeg и ссылка должна заканчиваться на соответствующее разрешение.
-
-**Post a link (link)** - Вывести в чат активную гиперссылку с указанным текстом в качестве заголовка.
-
-![pcutils](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img-player-utilities01.png)
-
-## ⚙Player menu
+⚙Players menu
 
 Вызов меню для настройки токена, листа персонажа с помощью встроенных функций скрипта Shaped Script Companion
 
 Иконка в действиях токена: ⚙
 
-![Shaped player menu](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-shaped-player-menu-v080.png)
-
-Макрос данного меню - [Player menu](https://github.com/palikhov/palant_roll20_setup/wiki/01.--Макросы#-player-menu) 
-
-
+![Меню игроков v.080](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-04.png)
 
 **Import spells** - вызывает меню импорта заклинаний в лист персонажа.
 
@@ -337,10 +322,40 @@ Remove spells - удаляет все заклинания с листа пер�
 
 **Long rest** - сделать длинный отдых этим персонажем.
 
+## Меню импорта заклинаний
+
+![Меню импорта заклинаний](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-14.png)
+
+
+## ✳️PC Utilities
+
+Следующая кнопка вызывает меню утилит для игрока
+
+Иконка в действиях токена: ✳️
+
+![Утилиты для игроков v.080](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-05.png)
+
+**Whisper to GM** - отправить сообщение "шепотом" мастеру.
+
+**Whisper to Token** - отправить сообщение "шепотом" игроку, который контролирует указанный токен.
+
+**Miscellaneous Roll20 roll** - быстро бросить к20
+
+**Calc** - вызов окна с функцией калькулятора. Просто ввести арифметические операции и нажать "Enter"
+
+**Turn /talktomyself on/off** - в Roll20 есть режим тишины для игрока, который позволяет заниматься отладкой макросов не загромаждая общий чат, который включается и выключается командой /talktomyself. Данная команда позволяет упростить эту операцию
+
+**Post an image (link)** - Вывести в чат изображение с активной ссылкой на изображение. Изображение должно быть в формате gif, png, jpg, jpeg и ссылка должна заканчиваться на соответствующее разрешение.
+
+**Post a link (link)** - Вывести в чат активную гиперссылку с указанным текстом в качестве заголовка.
+
+![pcutils](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img-player-utilities01.png)
 
 ## 🔯Features&Traits Utilities
 
-🔯
+Еще одно дополнительное меню служит для быстрого импорта в лист персонажа описания классовых, расовых свойств, особенности предыстории и приобретенных фич.
+
+![Меню вызова утилиты импорта классовых особенностей, свойств предыстории, расовых особенностей и фич](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-06.png)
 
 Class traits
 
@@ -351,35 +366,50 @@ Racial Traits
 Background Features
 
 
+## Вызов меню с AOE эффектами
 
-### End of Turn - конец хода (не доделано)
-
-Макрос ⏩️EoT переключает ход в Turn Order-е. Доступен всем игрокам, но не назначен как глобальная кнопка действия токена.
+![Меню запуска выбора аое эффекта через основное меню AOE](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-09.png)
 
 
-### Navigation (не доделано)
+![Различные макросы для вызова AOE effect-ов](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-08.png)
 
-**НЕ ДОДЕЛАНО**
+## Использование скрипта MapChange
 
 Отображение в действиях токена и списке макросов: 🗺️
 
 [🗺️ Nav]() 
 
+![Общий вид меню перемещения по картам](https://github.com/palikhov/palant_roll20_setup/blob/master/img/img-player-guide-010-10.png)
 
-### End of Turn (не доделано)
+## Установка походного порядка в пати с помощью скрипта MarchingOrder
+
+![Стартовое меню скрипта Походного порядка](https://github.com/palikhov/palant_roll20_setup/blob/master/img/img-player-guide-010-11.png)
+
+![Всплывающее окно выбора цели, за которой будет ходить выбранный токен](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-12.png)
+
+![Сообщение системы о том что Cale будет ходить за Selkar-ом](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-13.png)
+
+## Справочная информация о мастерах и ссылки для перехода на полезные ресурсы
+
+
+![Заметка с информацией о мастерах и основными ссылками](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img/img-player-guide-010-07.png)
+
+## End of Turn - конец хода 
+
+Макрос ⏩️EoT переключает ход в Turn Order-е. Доступен всем игрокам, но не назначен как глобальная кнопка действия токена.
 
 Макрос [⏩️EoT](https://github.com/palikhov/palant_roll20_setup/wiki/01.--❎️⛏Макросы#%EF%B8%8Feot) осуществляет передачу хода в Turn Tracker. Доступен всем игрокам, но не назначен как глобальная кнопка действия токена.
 
-### Создать чистый лист персонажа (не доделано)
-
-Макрос [📄NEW-CHARACTER](https://github.com/palikhov/palant_roll20_setup/wiki/01.--❎️⛏Макросы#new-character) создает чистый лист персонажа для игрока, который его запустил.
-
-
-### Изменение внешнего вида панели макросов
+## Изменение внешнего вида панели макросов
 
 Кнопки в панели в макросов можно редактировать - изменить цвет кнопки и надпись. При этом в надписи поддерживаются emoji,
 
 ![macrobarbuttonformatting](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/img-roll20-macrobar-button-formatting.png)
+
+-------------------------
+находится в разработке
+-------------------------
+
 
 ### Использование и оцифровка магических предметов
 
@@ -404,7 +434,7 @@ cocsop
 ```
 
 
-## Папки, вспомогательные токены  и информация в заметках
+## Папки, вспомогательные токены  и информация в заметках (устаревшая концепция, вся не очень часто нужная информация переносится на adventurersleague.wordpress.com )
 
 ### Вспомогательные токены
 
