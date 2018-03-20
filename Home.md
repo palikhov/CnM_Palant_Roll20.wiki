@@ -59,6 +59,12 @@
 * [R20 Tables Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-Rollable-Tables-Import-Excel-Companion)
 * [R20 Shaped Spellbook Manager Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Shaped-Spellbook-Manager-Excel-Companion)
 
+### Полезные мелочи
+
+* [Пользовательские букмарклеты]()
+* [Видео]()
+* [Полезные и неочевидные советы]()
+
 ### Полезные ссылки
 
 * [Полезные мелочи](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-мелочи-в-Roll20)
