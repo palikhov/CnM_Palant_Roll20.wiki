@@ -243,6 +243,10 @@ on("change:graphic:bar1_value", function(obj, prev) {
 
 [Backup](https://raw.githubusercontent.com/palikhov/palant_roll20_setup/master/tableexport.js)
 
+### Import macros between campaigns
+
+[Roll20 forum](https://app.roll20.net/forum/post/4606812/import-macros-between-campaigns/?pageforid=4607824#post-4607824)
+
 ### ***5e OGL NPC Action Damage Autoroller***
 
 https://app.roll20.net/forum/post/5685463/scriptlet-5e-ogl-npc-action-damage-autoroller
