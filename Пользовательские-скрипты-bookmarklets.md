@@ -162,3 +162,5 @@ javascript:(function(){$('#textchat-input textarea').val('SOMETEXT');$('#textcha
 ```
 
 [Roll20 forum](https://app.roll20.net/forum/post/2783252/copy-scripts-to-new-game/?pageforid=2783639#post-2783639)
+
+[script REQ] Aaron's Roll20 Enhancement pack - [Roll20 forum](https://app.roll20.net/forum/post/2344777/slug%7D)
