@@ -36,17 +36,17 @@
 
 ***
 
-## 🚫[F.A.Q.](https://github.com/palikhov/palant_roll20_setup/wiki/FAQ)
+## ❌[F.A.Q.](https://github.com/palikhov/palant_roll20_setup/wiki/FAQ)
 
-#### 🚫[Полезные видео](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-видео)
+#### [Полезные видео](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-видео)
 
-#### ❌[Пользовательские скрипты - Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/Пользовательские-скрипты-bookmarklets)
+#### [Пользовательские скрипты - Bookmarklets](https://github.com/palikhov/palant_roll20_setup/wiki/Пользовательские-скрипты-bookmarklets)
 
-#### ❌[Использование вкладки "Журнал" и заметок в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/08.-Использование-Журнала-(Journal)-в-Roll20)
+#### [Использование вкладки "Журнал" и заметок в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Использование-Журнала-(Journal)-в-Roll20)
 
 #### ❌[Изменение внешнего вида Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/09.-Изменение-внешнего-вида-Roll20-с-использованием-Stylish-или-Freestyler)
 
-#### ❎️[Настройка токена персонажа](https://github.com/palikhov/palant_roll20_setup/wiki/Токен-и-его-настройка)
+#### [Настройка токена персонажа](https://github.com/palikhov/palant_roll20_setup/wiki/Токен-и-его-настройка)
 
 #### ❌[Полезные приемы](https://github.com/palikhov/palant_roll20_setup/wiki/Полезные-приемы)
 
