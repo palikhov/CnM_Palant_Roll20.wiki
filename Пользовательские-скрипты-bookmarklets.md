@@ -161,6 +161,38 @@ javascript:$('<textarea></textarea>').attr({id: 'TheAaronAllScripts'}).css({widt
 javascript:(function(){$('#textchat-input textarea').val('SOMETEXT');$('#textchat-input button').click();})();
 ```
 
+
+javascript:(function(){$('#textchat-input textarea').val('%{Macros|Game}');$('#textchat-input button').click();})();
+
+
+...will invoke the ability macro 'Game' on the character 'Macros'. This can be saved to a bookmarklet in Chrome. (it should work in any browser that supports javascript in the URL bar). Basically, create a blank bookmark, and assign the code to it. It must start with "javascript:". Some browsers blank that out unless you specifically type it, so make sure it's there at the beginning. Give the Bookmarklet a unique name. For the one above, I used 'JMGame', for Javascript Menu Game. You can also put in API commands, boilerplate text, or anything you could physically type.
+
+
+Resize Turn Tracker: a per-session bookmarklet that reduces the size of the turn tracker.
+ref:(https://app.roll20.net/forum/permalink/2317121/)
+
+javascript:(function(){ $('#initiativewindow .characterlist .name').hide();$('#initiativewindow').parent().css('width','100px'); })();
+Here's one that sets it back:
+javascript:(function(){ $('#initiativewindow .characterlist .name').show();$('#initiativewindow').parent().css('width','200px'); })();
+
+You can actually do this locally via a Bookmarklet:
+
+
+Sort Transmogrifier list
+ref.(https://app.roll20.net/forum/permalink/4891027/)
+
+javascript:$('iframe').contents().find('.objects').each((c,e)=>{ let $e=$(e); $e.children().sort( (a,b)=>{ let name1=$(a).find(".name").text().toLowerCase(), name2=$(b).find(".name").text().toLowerCase(), comp = name1.localeCompare(name2); return comp; }) .each((i,c)=>$e.append(c)); }); 
+
+This is a bookmarklet that will sort your transmogrifier lists. In Chrome, just make a new bookmark with the above as the link. When you have the transmogrifier open and select this link, it will sort the currently open lists. You'll need to run it again when you choose a new list or after dragging things across to get the list back in order.
+
+Cycle thru Token Ability Macros
+ref.(https://app.roll20.net/forum/permalink/4891568/)
+
+javascript:(function(){ "use strict"; $('body').keydown(function(e) { var n,o,t; if( e && e.altKey && (48 <= e.keyCode) && (58 >= e.keyCode) ){ n=e.keyCode - ( 48===e.keyCode ? 38 : 49 ); o=$('#secondary-toolbar ul.mode.tokenactions'); if(o && 'none' !== o.css('display')) { t=o.children()[0].children[n]; if(t) { t.click(); } } } }); }());
+
+It lets you hit alt-1 through alt-0 to activate one of the first 10 Token Action buttons on the selected token.
+
+
 [Roll20 forum](https://app.roll20.net/forum/post/2783252/copy-scripts-to-new-game/?pageforid=2783639#post-2783639)
 
 [script REQ] Aaron's Roll20 Enhancement pack - [Roll20 forum](https://app.roll20.net/forum/post/2344777/slug%7D)
