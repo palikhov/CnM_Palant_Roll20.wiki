@@ -161,6 +161,13 @@ If a token moves across a trap at ANY point during its movement, the trap will b
 
 **Ссылки**  [GitHub](https://github.com/Roll20/roll20-api-scripts/tree/master/MonsterHitDice) ||| [Roll20 forum]() ||| [Roll20 wiki](https://wiki.roll20.net/Script:Monster_Hit_Dice)
 
+### [Script] Hexploration
+
+[Roll20 forum](https://app.roll20.net/forum/post/6179141/script-hexploration)
+
+### Page Navigator V2.X
+
+[Roll20 forum](https://app.roll20.net/forum/post/6057767/script-update-page-navigator-v2-dot-x-thread-2)
 
 ### Apply Damage
 
