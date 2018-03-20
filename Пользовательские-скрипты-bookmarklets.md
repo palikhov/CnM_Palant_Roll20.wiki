@@ -156,4 +156,9 @@ In Chrome, make a bookmark with that text as the URL.  When on an API page, clic
 javascript:$('<textarea></textarea>').attr({id: 'TheAaronAllScripts'}).css({width:'100%',height: '30em'}).text($('.script .editor').map(function(idx,e){return e.env.editor.getValue();}).toArray().join("\n/* ############################### */;\n\n")).appendTo('body');
 ```
 
+
+```
+javascript:(function(){$('#textchat-input textarea').val('SOMETEXT');$('#textchat-input button').click();})();
+```
+
 [Roll20 forum](https://app.roll20.net/forum/post/2783252/copy-scripts-to-new-game/?pageforid=2783639#post-2783639)
