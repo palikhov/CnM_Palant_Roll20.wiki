@@ -29,9 +29,9 @@
 ### Общие руководства
 
 * [Руководство по макросам для игроков](https://github.com/palikho/palant_roll20_setup/wiki/Руководство-по-макросам-для-игроков)
-* [Roll templates Шаблоны бросков](https://github.com/palikhov/palant_roll20_setup/wiki/12.-Roll-templates---Шаблоны-бросков)
+* [Roll templates Шаблоны бросков](https://github.com/palikhov/palant_roll20_setup/wiki/Шаблоны-бросков---Roll-templates)
 * [Советы по поводу настройки бросков костей в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Советы-по-поводу-настройки-бросков-костей-в-Roll20)
-* [Token Actions - Действия токена](https://github.com/palikhov/palant_roll20_setup/wiki/13.-Token-Actions---Действия-токена)
+* [Token Actions - Действия токена](https://github.com/palikhov/palant_roll20_setup/wiki/Token-Actions---Действия-токена)
 
 ### Библиотека макросов и скриптов
 
@@ -45,18 +45,19 @@
 * [Особенности заполнения листа персонажа Shaped](https://github.com/palikhov/palant_roll20_setup/wiki/05.-Особенности-заполнения-листа-персонажа-5eShaped)
 
 ### Лист персонажа OGL
-* [Руководство мастера по настройке Roll20 с использованием листа персонажа 5e OGL Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/07.-Пошаговое-руководство-для-ДМ-а-по-настройке-ROLL20-(5e-OGL-Roll20))
-* [Руководство для игроков OGL](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL)
+* [Руководство мастера по настройке Roll20 с использованием листа персонажа 5e OGL Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-ДМ-а-по-настройке-и-использованию-Roll20-Shaped)
+* [Руководство для игроков OGL](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-Shaped)
 
 ### Прочее
-* [Использование Журнала (Journal) в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/08.-Использование-Журнала-(Journal)-в-Roll20)
+* [Использование Журнала (Journal) в Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/Использование-Журнала-(Journal)-в-Roll20)
 * [Изменение внешнего вида Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/09.-Изменение-внешнего-вида-Roll20-с-использованием-Stylish-или-Freestyler)
 
 ### Дополнения Excel Companion
 
 * [R20 NPC Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-NPC-Directory-Excel-Companion)
-* [R20 Features Shaped Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Excel-Companion-to-Shaped)
+* [Roll20 Character Builder Shaped Excel Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-Character-Builder-Shaped-Excel-Companion)
 * [R20 Tables Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Roll20-Rollable-Tables-Import-Excel-Companion)
+* [R20 Shaped Spellbook Manager Companion](https://github.com/palikhov/palant_roll20_setup/wiki/Shaped-Spellbook-Manager-Excel-Companion)
 
 ### Полезные ссылки
 
@@ -64,29 +65,19 @@
 
 ***
 
-[X] - написать гайд по Identify
-
 [ ] - написать гайд по Alarm
 
 [ ] - написать гайд по Animate Dead
 
 [ ] - написать почему нельзя биндить добрых целестиалов и коатлей в частности.
 
-[X] - написать гайд по False Life
-
 [ ] - написать гайд по тактике dungeon crawling-а / в частности за визарда
 
 [ ] - написать гайд по процедуре обнаружения ловушек
 
-[x] - archpriest
-
 [ ] - hexblade warlock
 
-[x] - bladesinger wizard
-
 [ ] - war mage wizard
-
-[x] - champion archer
 
 [ ] - champion cavalier
 
