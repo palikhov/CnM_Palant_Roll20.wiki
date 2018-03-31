@@ -578,20 +578,18 @@
 
 ## Racial Features and Traits
 
-В разработке
-
-~~Следующая часть  работает с расовыми трейтами (аналогично классовым свойствам).~~
+Большая часть расовых свойств добавлена
 
 ## Backgrond Features 
 
-В разработке
+Расписаны, необходимо придумать как оформить. Добавлены ссылки на AL.WP.
 
-~~И последнее применение утилиты - добавление бэкграундовых свойств.~~
+
 
 ## Links
 Based on [Character Class Builder Macro for Shaped](https://app.roll20.net/forum/post/5806244/character-class-builder-macro-for-shaped-d-and-d-5e/?pageforid=5806244#post-5806244)
 
-[Download Excel Companion to Shaped  v.0.6.0beta](https://github.com/palikhov/palant_roll20_setup/raw/master/xlsx/Roll20%20ExcelShapedCompanion_v_0_6_0.xlsx)
+[Download Excel Companion to Shaped  v.0.8.6beta](https://github.com/palikhov/palant_roll20_setup/raw/master/xlsx/Roll20%20ExcelShapedCompanion_v_0_8_6.xlsx)
 
 
 ***
