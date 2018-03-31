@@ -2,6 +2,9 @@
 
 Файл состоит из двух частей: собственно Excel, в котором проводится формирование макросов [download R20ExcelShapedCompanion_v.0.8.5](https://github.com/palikhov/palant_roll20_setup/raw/master/xlsx/Roll20%20ExcelShapedCompanion_v_0_8_5.xlsx) и лист персонажа FTUtils
 
+[версия 0.8.6 от 31.03.2018](https://github.com/palikhov/palant_roll20_setup/raw/master/xlsx/Roll20%20ExcelShapedCompanion_v_0_8_6.xlsx) - все еще много недоработок, но кое-что удалось пофиксить.
+
+
 ## Общее описание
 Дополнение состоит из двух частей: собственно Excel, в котором проводится формирование макросов
 
