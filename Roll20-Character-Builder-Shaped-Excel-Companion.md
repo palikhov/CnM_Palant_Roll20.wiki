@@ -1,3 +1,7 @@
+[Хранилище файлов на Onedrive](https://1drv.ms/f/s!Atcrhwwo1lBApYx0IRwpafKLymThZA)
+
+***
+
 ## Общее описание
 
 Файл состоит из двух частей: собственно Excel, в котором проводится формирование макросов [download R20ExcelShapedCompanion_v.0.8.5](https://github.com/palikhov/palant_roll20_setup/raw/master/xlsx/Roll20%20ExcelShapedCompanion_v_0_8_5.xlsx) и лист персонажа FTUtils
@@ -591,6 +595,9 @@ Based on [Character Class Builder Macro for Shaped](https://app.roll20.net/forum
 
 [Download Excel Companion to Shaped  v.0.8.6beta](https://github.com/palikhov/palant_roll20_setup/raw/master/xlsx/Roll20%20ExcelShapedCompanion_v_0_8_6.xlsx)
 
+***
+
+[Хранилище файлов на Onedrive](https://1drv.ms/f/s!Atcrhwwo1lBApYx0IRwpafKLymThZA)
 
 ***
 
