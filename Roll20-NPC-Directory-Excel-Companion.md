@@ -1,3 +1,7 @@
+[Хранилище файлов на Onedrive](https://1drv.ms/f/s!Atcrhwwo1lBApYx0IRwpafKLymThZA)
+
+***
+
 ```
 version 0.1.0
 ```
@@ -10,3 +14,11 @@ version 0.1.0
 
 
 [Roll20 NPC Directory Excel Companion v.0.1.0](https://github.com/palikhov/palant_roll20_setup/raw/master/Roll20_NPC_Directory_Companion.xlsx)
+
+***
+
+[Хранилище файлов на Onedrive](https://1drv.ms/f/s!Atcrhwwo1lBApYx0IRwpafKLymThZA)
+
+***
+
+Также вас может заинтересовать:
