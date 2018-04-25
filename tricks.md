@@ -1,4 +1,4 @@
-Mood Lighting Tokens
+## Mood Lighting Tokens
 
 Sometimes you have the perfect map, but you are not sure at what time of day the characters will get there. It can hurt immersion if that forest ambush you had planned for noon instead had to go off at midnight because the PCs wanted to finish carousing at the local inn until last call. Your brightly lit woodland scene doesn't work as a spooky old forest at night. But you run with it and remind the players that it's really nighttime.
 
@@ -55,7 +55,7 @@ So create a dummy account. How to do this?
 3) When signing on, use either a different browser, or preferably a Private Browsing window of the same browser. If you are logged on to two different games in regular browser windows of the same browser, and need to refresh one, it will always refresh to the latest account joined. This will leave you logged into two windows with the same account. So open a private browsing window and log into your second account with that.
 Final Hint: Remember to sign out of your dummy account if you come here to post on the forums. Not that I've done that...
 
-Query ordering without affecting functionality
+## Query ordering without affecting functionality
 Sometimes you may have a macro that asks a series of questions to the user but due to the mechanics of the system they may get asked in an undesirable order. I know, first world problem but still a problem.
 The answer:
 API command syntax!
@@ -75,7 +75,7 @@ Turn on 3d dice and use something like the following:
 Its a niche market for sure but as long as you ignore the numbers on the dice you can still benefit from that digital bone throwing experience =D
 
 
-Keyboard Macro Shortcuts
+## Keyboard Macro Shortcuts
 With thanks to the Aaron for the basic Javascript
 Note: This method does not work with the current (as of this writing) version of Firefox Quantum, which does not support Javascript bookmarklets
 
