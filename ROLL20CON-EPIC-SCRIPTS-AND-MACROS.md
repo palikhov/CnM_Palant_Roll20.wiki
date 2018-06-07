@@ -1,12 +1,22 @@
-[Scripts](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#scripts)
+# * [Utility characters]()
 
-[Macros]()
+# 1. [DM Utilities OGL]()
 
-[Player Macros]()
+# 2. [Player Utilities OGL]()
 
-[DM Macros]()
+# * [Scripts](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#scripts)
 
+# * [Macros]()
 
+# 1. [Player Macros]()
+
+# 2. [DM Macros]()
+
+## Utility Character Sheets
+
+### DM Utilities
+
+### Player Utilities
 
 ## SCRIPTS
 
