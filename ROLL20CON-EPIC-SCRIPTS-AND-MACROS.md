@@ -119,6 +119,58 @@ Link: **[?{Link Title}](?{Link URL})**
 
 ## SCRIPTS
 
+### List of all installed scripts
+
+* ChatSetAttr
+* GroupCheck
+* GroupInitiative
+* 5th Edition OGL by Roll20 Companion
+* TokenMod
+* TokenNameNumber
+* Marching Order
+* HTML Builder
+* Welcome Package
+* Message of the Day
+* MonsterHitDice
+* OGL-Statblock.js
+* OGL-Token-Actions.js
+* TurnMarker-1.js
+* TurnTimer.js
+* Token Status Manager
+
+### ChatSetAttr
+
+### GroupCheck
+
+### GroupInitiative
+
+### 5th Edition OGL by Roll20 Companion
+
+### TokenMod
+
+### TokenNameNumber
+
+### Marching Order
+
+### HTML Builder
+
+### Welcome Package
+
+### Message of the Day
+
+### MonsterHitDice
+
+### OGL-Statblock.js
+
+### OGL-Token-Actions.js
+
+### TurnMarker-1.js
+
+### TurnTimer.js
+
+### Token Status Manager
+
+
 ## OGL MACROS
 
 
