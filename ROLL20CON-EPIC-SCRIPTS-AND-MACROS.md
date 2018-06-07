@@ -1,5 +1,7 @@
 ## Table of Contents
 
+***
+
 ### 1. [Utility characters]()
 
 * ### [DM Utilities OGL]()
