@@ -1,17 +1,40 @@
+[Scripts]()
+
+[Macros]()
+
+[Player Macros]()
+
+[DM Macros]()
+
+
+
 ## SCRIPTS
 
-## MACROS
-### ⚔Init
+## OGL MACROS
 
+
+### Definition of description's format
+
+I will describe used macros in next format:
+
+**Name** - logical name of macros, for example - OGL_init
+**Shown name** - short version with using of emoji (as described in Clever Tricks)
+**Needed API script**x - if macro will use some Api
+```
+Code of macro is ready to be copy-pasted in Roll20
+```
+### OGL_Init
+**Snown name** - ⚔Init
 **Description:** It rolls initative for selected token
 ```
 /me 's initiative is [[1d20 + @{selected|dexterity_mod}&{tracker}]]
 ```
-### Skills OGL
+### OGL_Skills
 
-Name: ✅
+**Snown name** ✅
 
 **Description:** Token action to roll skill check for selected token
+
 ```
 @{selected|wtype}&{template:simple} @{selected|rtype}?{Skill
 |Acrobatics,+[[(@{selected|acrobatics_bonus}@{selected|pbd_safe}*(1-ceil((@{selected|npc})*0.00001)))+(@{selected|npc_acrobatics}*@{selected|npc})]][ACRO] ]]&#125;&#125; {{rname=^{acrobatics-u&#125;&#125;&#125; {{mod=[[ [[(@{selected|acrobatics_bonus}@{selected|pbd_safe}*(1-ceil((@{selected|npc})*0.00001)))+(@{selected|npc_acrobatics}*@{selected|npc})]][ACRO] ]]&#125;&#125; {{r1=[[@{selected|d20}+[[(@{selected|acrobatics_bonus}@{selected|pbd_safe}*(1-ceil((@{selected|npc})*0.00001)))+(@{selected|npc_acrobatics}*@{selected|npc})]][ACRO] ]]
@@ -35,9 +58,11 @@ Name: ✅
 }}} @{selected|global_skill_mod} @{selected|charname_output}
 ```
 
-### AbilityChecksOGL
+### OGL Ability Checks
 
-Name: ✔️
+**Snown name** ✔️
+
+**Description:** Token action to roll ability check for selected token
 
 ```
 @{selected|wtype}&{template:simple} @{selected|rtype}?{Stat
@@ -49,9 +74,9 @@ Name: ✔️
 |Charisma,+[[@{selected|charisma_mod}]][CHA] ]]&#125;&#125; {{rname=^{charisma-u&#125;&#125;&#125; {{mod=[[ [[@{selected|charisma_mod}]][CHA] ]]&#125;&#125; {{r1=[[@{selected|d20}+[[@{selected|charisma_mod}]][CHA] ]]
 }}} @{selected|global_skill_mod} @{selected|charname_output}
 ``` 
-### SavesOGL
+### OGL Saves
 
-Name: 🎲
+**Snown name** 🎲
 
 **Description:** Token action to roll saves for selected token
 
@@ -67,7 +92,11 @@ Name: 🎲
 
 ```
 
-### short rest
+### OGL Short Rest
+
+**Snown name** 
+
+**Description**
 
 ```
 @{selected|wtype}&{template:simple} {{rname=^{hit-dice-u}}} {{mod=?{How many hit dice would you like to spend?|1}D@{selected|hitdie_final}+[[@{selected|constitution_mod}*?{How many hit dice would you like to spend?}[CON]]]}} {{r1=[[ ?{How many hit dice would you like to spend?}d@{selected|hitdie_final}+[[@{selected|constitution_mod}* ?{How many hit dice would you like to spend?}]][CON]]]}} {{normal=1}} @{selected|charname_output} {{charname=@{selected|token_name}}}
@@ -75,12 +104,11 @@ Name: 🎲
 ```
 
 
-## Макросы для ДМ-ов OGL
+## Dungeon Master's OGL Macros
 
-### ⚙⚔ Group-initiative-OGL-setup
-**Описание:** Одноразовый макрос - производит настройку Group Initiative для листа персонажа Roll20 5e OGL 
+### OGL Setup Group Initiative and Checks
+**Description** Одноразовый макрос - производит настройку Group Initiative для листа персонажа Roll20 5e OGL 
 
-**Требуемые скрипты:** N/A
 ```
 !group-check-config --import 5E-OGL
 !group-init --del-group 1
@@ -88,74 +116,73 @@ Name: 🎲
 !group-init --add-group --bare initiative_bonus
 ```
 
-### 💤LR
+### Long Rest
 
-**Описание:** Делает длинный отдых персонажу (обновляет значения расходуемых ресурсов и обновляет значение bar3) ***Automated Long Rest and Token Bar Refresh***
+**Snown name** 💤LR
 
-**Требуемые скрипты:** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod), [5th Edition OGL by Roll20 Companion](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#5th-edition-ogl-by-roll20-companion)
+**Description :** Делает длинный отдых персонажу (обновляет значения расходуемых ресурсов и обновляет значение bar1) ***Automated Long Rest and Token Bar Refresh***
+
+**API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod), [5th Edition OGL by Roll20 Companion](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#5th-edition-ogl-by-roll20-companion)
 ```
 !longrest @{selected|character_name}
-!token-mod --set bar3_reset|
+!token-mod --set bar1_reset|
 ```
 
 
-### 💀MONSTER-SETUP
+### Monster Token Setup
 
 💀M
 
->НЕОБХОДИМО ПРОТЕСТИРОВАТЬ
 
+**Description:** Настройка токена монстра (1 лист персонажа - много монстров)
 
-**Описание:** Настройка токена монстра (1 лист персонажа - много монстров)
-
-**Требуемые скрипты:** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
+**API scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
 ```
 !token-mod --set bar3_link| bar2_link| bar1_link| showname|yes bar3|[[@{selected|npc_hpformula}]] bar2_value|@{selected|npc_ac} bar1_value|@{selected|npc_speed} height|[[@{selected|token_size}*70]] width|[[@{selected|token_size}*70]] name|"@{selected|npc_name} %%NUMBERED%%" bar1_max| bar2_max| defaulttoken
 ```
 
-### 💀NAMED-NPC-SETUP
->НЕОБХОДИМО ПРОТЕСТИРОВАТЬ
+### NPC Token Setup
 
 💀N
 
-**Описание:** Настройка токена неигрового персонажа (1 лист персонажа - много монстров)
+**Description** Настройка токена неигрового персонажа (1 лист персонажа - много монстров)
 
-**Требуемые скрипты:** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
+**API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
 ```
 !token-mod --set  bar3_reset| bar1_reset| bar2_reset| bar3_link|hp showname|yes bar3|@{selected|hp|max} bar2_value|@{selected|npc_ac} bar1_value|@{selected|npc_speed} height|[[@{selected|token_size}*70]] width|[[@{selected|token_size}*70]] name|"@{selected|npc_name}" defaulttoken
 ```
-### 💀PC Setup
+### PC Token Setup
 
 💀P
 
->НЕОБХОДИМО НАПИСАТЬ
-**Описание:**
 
-**Требуемые скрипты:** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
+**Description**
+
+**API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
 ```
 !token-mod --set  bar3_reset| bar1_reset| bar2_reset| bar3_link|hp showname|yes bar3|@{selected|hp|max} bar2_value|@{selected|ac} bar1_value|@{selected|speed} height|[[@{selected|token_size}*70]] width|[[@{selected|token_size}*70]] name|"@{selected|character_name}" defaulttoken
 !token mod light_hassight --on 
 !token-mod --set light_radius#60 light_dimradius#=0 --off light_otherplayers
 ```
-### clear all status marker
+### Clear all status markers
 
 ```
 !token-mod --set statusmarkers|=blue|-blue
 ```
 
 
-### Moving selected tokens to gm layer
+### Move selected tokens to gm layer
 
 ```
 !token-mod --set layer|gmlayer
 ```
 
-### GameUtilities-0
+### OGL Dungeon Master Utilities 1
 
 
 Название в панели: 📘
 
-**Описание:**
+**Description**
 
 Set Default Token - устанавливает выбранный токен как токен по умолчанию для выбранного в настройках токена листа персонажа.
 
@@ -169,7 +196,7 @@ Create Attacks - создание кнопки Attacks вызывающей ме
 
 Create Checks - создание кнопки Other вызывающей меню с проверками характеристик, навыков и спас-бросков
 
-**Требуемые скрипты:** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod), [Token actions](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#token-actions), [5eOGL-books](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#5eogl-books)
+**API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod), [Token actions](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#token-actions), [5eOGL-books](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#5eogl-books)
 ```
 /w gm &{template:default}{{name=**Token-mod api**
 [Set Default Token](!token-mod --set defaulttoken)
@@ -180,27 +207,27 @@ Create Checks - создание кнопки Other вызывающей мен�
 
 
 
-### ​​​​​​​​​GameUtilitiesOGL-1
+### OGL Dungeon Master Utilities 2
 
 Название в панели: 📗
 
 
 >разобраться и понять
-**Описание:** ХЗ
+**Description** ХЗ
 
-**Требуемые скрипты:** [Group Check](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#groupcheck)
+**API Scripts** [Group Check](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#groupcheck)
 ```
 /w gm &{template:default}{{name=Game Utilitiess}}{{[Group Check](!group-check)[Reset HP](!token-mod --set bar3_reset|0)}}{{**Saves & Damage**}}{{[Play Slots](!token-mod --set statusmarkers|red:[[1d9]]|green:[[1d9]]|blue:[[1d9]] )}}{{**MI**}}{{[Players can ids](!token-mod --config players-can-ids|on)[Show name](!token-mod --on showname)[move selected tokens to gm layer](!token-mod --set layer|gmlayer)[turn blue aura on](!token-mod --on showplayers_aura1 --set aura1_radius|35 aura1_color|0000ff)}}{{[help](!token-mod --help)}}{{**Nameplate**}}{{[Name On](!token-mod --set showplayers_name|yes showname|yes) | [Name Off](!token-mod --set showplayers_name|no showname|yes)}}{{**Light & Vision**}}{{[Snuff](!token-mod --set light_otherplayers|off light_radius|0 light_dimradius|0 light_angle|360) | [Sight](!token-mod --on showname light_hassight light_angle|360) | [Blind](!token-mod --off showname light_hassight light_angle|360) | [Spot](!token-mod --set light_otherplayers|on light_radius|1 light_dimradius|0 light_angle|360) | [GM](!token-mod --set light_otherplayers|off light_radius|5 light_dimradius|5 light_angle|360)[Candle](!token-mod --set light_otherplayers|on light_radius|5 light_dimradius|0 light_angle|360) | [Lamp](!token-mod --set light_otherplayers|on light_radius|30 light_dimradius|15 light_angle|360) | [Torch](!token-mod --set light_otherplayers|on light_radius|40 light_dimradius|20 light_angle|360)[Hooded Lantern](!token-mod --set light_otherplayers|on light_radius|60 light_dimradius|30 light_angle|360) | [Bullseye Lantern](!token-mod --set light_otherplayers|on light_radius|120 light_dimradius|60 light_angle|90)[Darkvision](!token-mod --set light_otherplayers|off light_radius|60 light_dimradius|0 light_angle|360) | [DV90](!token-mod --set light_otherplayers|off light_radius|90 light_dimradius|0 light_angle|360) | [DV120](!token-mod --set light_otherplayers|off light_radius|120 light_dimradius|0 light_angle|360) | [*Light*](!token-mod --set light_otherplayers|on light_radius|40 light_dimradius|20 light_angle|360) | [*Daylight*](!token-mod --set light_otherplayers|on light_radius|120 light_dimradius|60 light_angle|360) | [*Faerie Fire*](!token-mod --set light_otherplayers|on light_radius|1 light_angle|3600 light_dimradius|0 statusmarkers|purple light_angle|360)}}{{**Status**}}{{[Blue](!token-mod --set statusmarkers|!blue) | [Purple](!token-mod --set statusmarkers|!purple) | [Pink](!token-mod --set statusmarkers|!pink) | [Yellow](!token-mod --set statusmarkers|!yellow) | [OFF](!token-mod --set statusmarkers|=dead|-dead)}}{{**Miscellaneous**}}{{[Follow](!showMarchingOrderMenu) }}{{**Initiative**}}{{[Roll Initiative](!group-init) | [Clear Tracker](!clear)}}{{[Sort Tracker](!order)}}{{**menu**}}{{[Set Default Token](!token-mod --set defaulttoken) }}
 
 
 ```
-### ​​​​​​​​​GameUtilitiesOGL-1
+### OGL Dungeon Master Utilities 3
 
 📕
->разобраться и понять
-**Описание:** ХЗ
 
-**Требуемые скрипты:** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
+**Description** ХЗ
+
+**API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
 ```
 /w gm &{template:default} {{name=Game Utilities 2}}{{
 **Saves & Damage**
@@ -235,17 +262,17 @@ Create Checks - создание кнопки Other вызывающей мен�
 }}
 ```
 
-### 👁‍🗨SELECTED-PERCEPTION
+### OGL Whisper Perception Check of Selected token
 
-**Описание:** Скрытно от игрока осуществляет проверку Восприятия и выводит информацию о пассивном Восприятии "шепотом" в чат.
+**Description** Скрытно от игрока осуществляет проверку Восприятия и выводит информацию о пассивном Восприятии "шепотом" в чат.
 
-**Требуемые скрипты:** N/A
+**API Scripts** N/A
 ```
 /w gm @{selected|wtype}&{template:npc}{{always=1}} {{name=@{selected|npc_name}}} {{rname=Perception}} {{mod=}} {{r1=[[@{selected|d20}+[[@{selected|npc_perception}]][PERCEPTION]]]}} {{r2=[[@{selected|d20}+[[@{selected|npc_perception}]][PERCEPTION]]]}} 
 /w gm @{selected|wtype}&{template:npc}{{normal=1}}{{name=@{selected|npc_name}}}{{rname=Passive Perception}} {{mod=}} {{r1=[[10+[[@{selected|npc_perception}]][PERCEPTION]]]}}
 ```
 
-### Party Perception
+### Whisper Perception Checks of Entire Party
 
 **Описание**: втайне от игроков делает активную проверку Perception и выводит показатель пассивного Восприятия.
 
@@ -258,38 +285,19 @@ Create Checks - создание кнопки Other вызывающей мен�
 ```
 ### 👁Perception
 
-**Описание:** Быстрая проверка Восприятия.
+**Description** Быстрая проверка Восприятия.
 
-**Требуемые скрипты:** N/A
+**API Scripts** N/A
 ```
 /w gm Perception: %{Selected|npc_perception} @{selected|wtype}&{template:npc} {{name=@{selected|npc_name}}} {{rname=Perception}} {{mod=@{selected|npc_perception}}} {{r1=[[1d20+@{selected|npc_perception}]]}} @{selected|rtype}+@{selected|npc_perception}]]}}
 
-```
-
-### Party Stealth
-
-**Описание**: втайне от игроков делает активную проверку Cкрытности.
-
-Перед использованием необходимо заменить PC1, PC2, PC3, PC4 на имена персонажей.
-```
-
-```
-
-### Party Insight
-
-**Описание**: втайне от игроков делает активную проверку Insight.
-
-Перед использованием необходимо заменить PC1, PC2, PC3, PC4 на имена персонажей.
-```
-
-```
 
 
 ### ❤❤healing-potions
 
-**Описание:** С помощью выпадающего списка используется один из видов лечебных зелий, восстанавливая соответствующее количество HP
+**Description** С помощью выпадающего списка используется один из видов лечебных зелий, восстанавливая соответствующее количество HP
 
-**Требуемые скрипты:** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
+**API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
 ```
 &{template:npcaction} ?{Type| Healing, {{rname=Potion of Healing}} {{name=**@{Selected|character_name} is healed.**}} {{r1=[[ {@{target|Target|bar1}+2d4+2, @{target|Target|bar1|Max}d1}kl1]]}}
 
@@ -303,9 +311,9 @@ Create Checks - создание кнопки Other вызывающей мен�
 ```
 ### 🛠️Base-menu
 >проверить. абсолютно не уверен что работает так как я ожидаю
-**Описание:** Настройка токена
+**Description** Настройка токена
 
-**Требуемые скрипты:** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
+**API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
 ```
 !token-mod {{
   --on showname 
@@ -327,10 +335,10 @@ Create Checks - создание кнопки Other вызывающей мен�
 ```
 
 ### 🗡ApplyDamage
->разобраться и понять
-**Описание:** ХЗ
 
-**Требуемые скрипты:** [Group Check](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#groupcheck)
+**Description** ХЗ
+
+**API Scripts** [Group Check](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#groupcheck)
 ```
 !group-check {{
 --Dexterity Save
@@ -346,9 +354,9 @@ Create Checks - создание кнопки Other вызывающей мен�
 ```
 ### ✍🏻Easy-Exp-Macros-OGL
 
-**Описание:** Позволяет легко учитывать получаемый опыт, как с токенов противников, которые были побеждены так и с учетом ручного ввода. Версия для листа OGL 
+**Description** Позволяет легко учитывать получаемый опыт, как с токенов противников, которые были побеждены так и с учетом ручного ввода. Версия для листа OGL 
 
-**Требуемые скрипты:** [Easy Expirience](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#easyexperience)
+**API Scripts** [Easy Expirience](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#easyexperience)
 ```
 /w gm &{template:default} {{name= Easy Experience}} {{content= 
 Selected Token
@@ -361,9 +369,9 @@ End of Session
 ```
 ### 💀❤NPC-RND-HP
 
-**Описание:** Перебрасывает значение HP у монстра / NPC перепрописывая их в токене
+**Description** Перебрасывает значение HP у монстра / NPC перепрописывая их в токене
 
-**Требуемые скрипты:** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
+**API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
 ```
 !token-mod --set bar3|[[@{selected|npc_hpformula}]] 
 ```
