@@ -426,7 +426,7 @@ Create Checks - creating token action "Other" which will send to chat list of al
 
 ### OGL Whisper Perception Check of Selected token
 
-**Description** Скрытно от игрока осуществляет проверку Восприятия и выводит информацию о пассивном Восприятии "шепотом" в чат.
+**Description** 
 
 **API Scripts** N/A
 ```
@@ -436,9 +436,7 @@ Create Checks - creating token action "Other" which will send to chat list of al
 
 ### Whisper Perception Checks of Entire Party
 
-**Описание**: втайне от игроков делает активную проверку Perception и выводит показатель пассивного Восприятия.
-
-Перед использованием необходимо заменить PC1, PC2, PC3, PC4 на имена персонажей.
+**Описание**: 
 ```
 /w gm @{PC1|wtype}&{template:npc}{{always=1}} {{name=@{PC1|npc_name}}} {{rname=Perception}} {{mod=}} {{r1=[[@{PC1|d20}+[[@{PC1|npc_perception}]][PERCEPTION]]]}} {{r2=[[@{PC1|d20}+[[@{PC1|npc_perception}]][PERCEPTION]]] Passive [[10+[[@{PC1|npc_perception}]][PERCEPTION]]]}} 
 /w gm @{PC2|wtype}&{template:npc}{{always=1}} {{name=@{PC2|npc_name}}} {{rname=Perception}} {{mod=}} {{r1=[[@{PC2|d20}+[[@{PC1|npc_perception}]][PERCEPTION]]]}} {{r2=[[@{PC2|d20}+[[@{PC2|npc_perception}]][PERCEPTION]]] Passive [[10+[[@{PC2|npc_perception}]][PERCEPTION]]]}} 
@@ -447,7 +445,7 @@ Create Checks - creating token action "Other" which will send to chat list of al
 ```
 ### 👁Perception
 
-**Description** Быстрая проверка Восприятия.
+**Description** Fast Perception check 
 
 ```
 /w gm Perception: %{Selected|npc_perception} @{selected|wtype}&{template:npc} {{name=@{selected|npc_name}}} {{rname=Perception}} {{mod=@{selected|npc_perception}}} {{r1=[[1d20+@{selected|npc_perception}]]}} @{selected|rtype}+@{selected|npc_perception}]]}}
@@ -457,7 +455,7 @@ Create Checks - creating token action "Other" which will send to chat list of al
 
 
 ### 🛠️Base-menu
-**Description** Настройка токена
+**Description** 
 
 **API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
 ```
@@ -492,7 +490,7 @@ Create Checks - creating token action "Other" which will send to chat list of al
     @{target|Target|token_id}
 }}
 ```
-### TokenUtilsOGL
+### Token Utilities 1
 
 🔗Token
 ```
@@ -536,7 +534,7 @@ Light/Vision options:
 }}
 ```
 
-### for spells
+### Template for spells
 
 ```
 /w @{selected|character_name} &{template:npcaction} {{rname=Spells}} {{description=Select Spell
