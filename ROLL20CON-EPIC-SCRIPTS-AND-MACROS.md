@@ -724,7 +724,7 @@ My 10 **Rays** do **Fire Damage** to selected targets
 
 
 
-### Заготовка для спеллбука NPC
+### Template for NPC spellbook
 
 ```
 @{wtype} &{template:default}{{name=@{character_name} Spellcasting}} {{Spell Save DC @{spell_save_dc}=@{spell_attack_bonus} to hit with spell attacks}}{{Spells
