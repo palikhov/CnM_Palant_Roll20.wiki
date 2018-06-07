@@ -454,18 +454,7 @@ Create Checks - creating token action "Other" which will send to chat list of al
 ```
 
 
-### ❤❤healing-potions
 
-**Description** С помощью выпадающего списка используется один из видов лечебных зелий, восстанавливая соответствующее количество HP
-
-**API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
-```
-&{template:npcaction} ?{Type| Healing, {{rname=Potion of Healing}} {{name=**@{Selected|character_name} is healed.**}} {{r1=[[ {@{target|Target|bar1}+2d4+2, @{target|Target|bar1|Max}d1}kl1]]}}
-!token-mod --set bar1_value|[[{@{target|Target|bar1}+2d4+2, @{target|Target|bar1|Max}d1}kl1]] --ids @{target|Target|token_id}  | Greater, {{rname=Greater Potion of Healing}} {{name=**@{Selected|character_name} is healed.**}} {{r1=[[ {@{target|Target|bar1}+4d4+4, @{target|Target|bar1|Max}d1}kl1]]}}
-!token-mod --set bar1_value|[[{@{target|Target|bar1}+4d4+4, @{target|Target|bar1|Max}d1}kl1]] --ids @{target|Target|token_id} | Superior, {{rname=Superior Potion of Healing}} {{name=**@{Selected|character_name} is healed.**}} {{r1=[[ {@{target|Target|bar1}+8d4+8, @{target|Target|bar1|Max}d1}kl1]]}}
-!token-mod --set bar1_value|[[{@{target|Target|bar1}+8d4+8, @{target|Target|bar1|Max}d1}kl1]] --ids @{target|Target|token_id}| Supreme, {{rname=Supreme Potion of Healing}} {{name=**@{Selected|character_name} is healed.**}} {{r1=[[ {@{target|Target|bar1}+10d4+20, @{target|Target|bar1|Max}d1}kl1]]}}
-!token-mod --set bar1_value|[[{@{target|Target|bar1}+10d4+20, @{target|Target|bar1|Max}d1}kl1]] --ids @{target|Target|token_id}}
-```
 
 ### 🛠️Base-menu
 **Description** Настройка токена
@@ -585,7 +574,7 @@ inventory  > itemname
 **Immunity Condition** = @{selected|npc_condition_immunities}} **Senses** = @{selected|npc_senses}}}
 ```
 
-### Scorching Ray macro
+### Scorching Ray + Hex macro
 
 ```
 &{template:default}{{name=Scorching Ray}}{{attack = + [[1d4]] on attack roll If bless is active
