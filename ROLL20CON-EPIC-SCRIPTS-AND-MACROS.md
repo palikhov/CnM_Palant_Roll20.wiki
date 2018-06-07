@@ -2,17 +2,17 @@
 
 ### 1. [Utility characters]()
 
-### * [DM Utilities OGL]()
+* ### [DM Utilities OGL]()
 
-### * [Player Utilities OGL]()
+* ### [Player Utilities OGL]()
 
 ### 2. [Scripts](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#scripts)
 
 ### 3. [Macros]()
 
-### * [Player Macros]()
+* ### [Player Macros]()
 
-### * [DM Macros]()
+* ### [DM Macros]()
 
 
 ***
