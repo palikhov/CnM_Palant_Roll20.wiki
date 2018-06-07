@@ -1,4 +1,4 @@
-[Scripts]()
+[Scripts](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#scripts)
 
 [Macros]()
 
