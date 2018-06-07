@@ -487,7 +487,6 @@ Create Checks - creating token action "Other" which will send to chat list of al
 ```
 
 ### 🛠️Base-menu
->проверить. абсолютно не уверен что работает так как я ожидаю
 **Description** Настройка токена
 
 **API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
@@ -540,7 +539,7 @@ Create Checks - creating token action "Other" which will send to chat list of al
 
 
 ### Light/Vision options
->Сверить с другими меню по видимости/обзору/зрению взять лучшее и потом удалить
+
 👁
 ```
 ?{
@@ -589,20 +588,20 @@ inventory  > itemname
 ### Statblock macro
 
 ```
-/w GM &{template:npcaction} {{rname=@{selected|npc_name}}} {{description=**AC** = @{selected|AC}
+/w GM &{template:npcaction} {{rname=@{selected|npc_name}}} {{description=**AC** = @{selected|npc_AC}
 **Type** = @{selected|npc_type}
-**Challenge** = @{selected|npcd_challenge}
-**XP** = @{selected|npcd_xp}
+**Challenge** = @{selected|npc_challenge}
+**XP** = @{selected|npc_xp}
 **HP** = @{selected|npc_hpbase}
 **Speed** = @{selected|npc_speed}
-**STR** = @{selected|strength} @{selected|npcd_str_mod}
-**DEX** = @{selected|dexterity} @{selected|npcd_dex_mod}
-**CON** = @{selected|constitution}} @{selected|npcd_con_mod}
-**INT** = @{selected|intelligence} @{selected|npcd_int_mod}
-**WIS** = @{selected|wisdom} @{selected|npcd_wis_mod}
-**CHA** = @{selected|charisma} @{selected|npcd_cha_mod}
+**STR** = @{selected|strength} @{selected|strength_mod}
+**DEX** = @{selected|dexterity} @{selected|dexterity_mod}
+**CON** = @{selected|constitution}} @{selected|constitution_mod}
+**INT** = @{selected|intelligence} @{selected|intelligence_mod}
+**WIS** = @{selected|wisdom} @{selected|wisdom_mod}
+**CHA** = @{selected|charisma} @{selected|charisma_mod}
 **Immunity** = @{selected|npc_immunities}}
-**Immunity Condition** = @{selected|npc_condition_immunities}} **Senses** = @{selected|npc_sensesbase}}}
+**Immunity Condition** = @{selected|npc_condition_immunities}} **Senses** = @{selected|npc_senses}}}
 ```
 
 ### Scorching Ray macro
