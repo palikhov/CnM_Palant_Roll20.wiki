@@ -734,7 +734,7 @@ My 10 **Rays** do **Fire Damage** to selected targets
 }}
 ```
 
-## Макросы для магических предметов
+## Magic Items Macros
 
 ### Wand of Magic Missiles OGL
 
