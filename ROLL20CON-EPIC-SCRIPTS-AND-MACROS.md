@@ -1,16 +1,22 @@
-### * [Utility characters]()
+## Table of Contents
 
-### 1. [DM Utilities OGL]()
+### 1. [Utility characters]()
 
-### 2. [Player Utilities OGL]()
+### * [DM Utilities OGL]()
 
-### * [Scripts](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#scripts)
+### * [Player Utilities OGL]()
 
-### * [Macros]()
+### 2. [Scripts](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#scripts)
 
-### 1. [Player Macros]()
+### 3. [Macros]()
 
-### 2. [DM Macros]()
+### * [Player Macros]()
+
+### * [DM Macros]()
+
+
+***
+
 
 ## Utility Character Sheets
 
