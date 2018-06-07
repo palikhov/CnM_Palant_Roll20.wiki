@@ -459,7 +459,7 @@ Create Checks - creating token action "Other" which will send to chat list of al
 
 ```
 /w gm Perception: %{Selected|npc_perception} @{selected|wtype}&{template:npc} {{name=@{selected|npc_name}}} {{rname=Perception}} {{mod=@{selected|npc_perception}}} {{r1=[[1d20+@{selected|npc_perception}]]}} @{selected|rtype}+@{selected|npc_perception}]]}}
-
+```
 
 
 ### ❤❤healing-potions
