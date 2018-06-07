@@ -4,7 +4,7 @@
 
 ### 1. [Utility characters](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#utility-character-sheets)
 
-* ### [DM Utilities OGL]()
+* ### [DM Utilities OGL](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#dm-utilities)
 
 * ### [Player Utilities OGL]()
 
