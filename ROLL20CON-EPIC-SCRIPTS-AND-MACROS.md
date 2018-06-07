@@ -30,12 +30,16 @@
 * ### [Dungeon Master Utilities 3](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#ogl-dungeon-master-utilities-3)
 * ### [Token Utilities](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#tokenutilsogl)
 * ### [Light and vision setup](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#lightvision-options)
-## 4. [Bonus macros](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#bonus)
+
+## **4. [Bonus macros](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#bonus)**
+
 * ### [Template for any repeating section of the OGL sheet](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#a-macro-template-for-any-repeating-section-of-the-ogl-sheet)
 * ### [Template for spells of the OGL sheet](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#for-spells)
 * ### [Statblock](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#statblock-macro)
 * ### [Scorching Ray](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#scorching-ray-macro)
-* ### []()
+
+## **5. [Macros for Magic Items](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#magic-items-macros)**
+
 * ### [Wand of Magic Missiles](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#wand-of-magic-missiles-ogl)
 * ### [Staff of Healing](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#staff-of-healing-ogl)
 
