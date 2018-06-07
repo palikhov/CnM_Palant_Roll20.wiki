@@ -24,7 +24,83 @@
 
 ### DM Utilities
 
+
+
+
 ### Player Utilities
+
+### > Whisper to GM
+
+**Name:** wgm
+
+**Description:**
+
+```
+/w gm ?{Message}
+```
+
+### > Whisper to Token
+
+**Name:** wch
+
+**Description:**
+
+```
+/emas @{selected|token_name} speaks low.
+/w @{target|token_name} ?{"What"|um}
+```
+
+### > Miscellaneous D20 Rol
+
+**Name:** roll
+
+**Description:**
+
+```
+/me rolls a [[1d20+?{modifier|0}]] for ?{reason|no reason}.
+```
+
+### > Calculator
+
+**Name:** calc
+
+**Description:**
+
+```
+**=** [[?{Calculator}]]
+```
+
+### Turn /talktomyself on/off
+
+**Name:** ttms
+
+**Description:**
+
+```
+/talktomyself
+```
+
+### Post an Image
+
+**Name:** img
+
+**Description:**
+
+```
+[Image](?{Image URL})
+```
+
+### Post a Link
+
+**Item of Menu** 
+
+**Name:** link
+
+**Description:**
+
+```
+Link: **[?{Link Title}](?{Link URL})**
+```
 
 ## SCRIPTS
 
@@ -41,6 +117,24 @@ I will describe used macros in next format:
 ```
 Code of macro is ready to be copy-pasted in Roll20
 ```
+
+### Player Utiliy Sheet Menu
+
+**Name of Macros** PCUtilsOGL
+
+```
+/w @{selected|character_name} &{template:desc} {{desc=
+**PC Utilities**
+
+[> Whisper to GM (wgm)](~PCutilsOGL|wgm)  
+[> Whisper to Token (wch)](~PCutilsOGL|wch)
+[> Miscellaneous D20 Roll (roll)](~PCutilsOGL|roll) 
+[> Calculator (calc)](~PCutilsOGL|calc) 
+[> Turn /talktomyself on/off (ttms)](~PCutilsOGL|ttms)
+[> Post an Image (img)](~PCutilsOGL|img) 
+[> Post a Link (link)](~PCutilsOGL|link) }}
+```
+
 ### OGL_Init
 **Snown name** - ⚔Init
 **Description:** It rolls initative for selected token
