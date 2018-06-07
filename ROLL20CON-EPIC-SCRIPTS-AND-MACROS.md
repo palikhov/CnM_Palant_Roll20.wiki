@@ -20,15 +20,15 @@
 * ### [Saves](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#ogl-saves)
 * ### [Short Rest](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#ogl-short-rest)
 * ### [DM Macros](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#dungeon-masters-ogl-macros)
-* ### [](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#ogl-setup-group-initiative-and-checks)
-* ### [](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#long-rest)
-* ### [](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#monster-token-setup)
-* ### [](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#npc-token-setup)
-* ### [](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#pc-token-setup)
-* ### [](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#ogl-dungeon-master-utilities-1)
-* ### []()
-* ### []()
-* ### []()
+* ### [Setup Group Initiative and Checks](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#ogl-setup-group-initiative-and-checks)
+* ### [💤 Long Rest](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#long-rest)
+* ### [💀 Monster Token Setup](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#monster-token-setup)
+* ### [💀 NPC Token Setup](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#npc-token-setup)
+* ### [💀 PC Token Setup](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#pc-token-setup)
+* ### [Dungeon Master Utilities 1](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#ogl-dungeon-master-utilities-1)
+* ### [Dungeon Master Utilities 2](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#ogl-dungeon-master-utilities-2)
+* ### [Dungeon Master Utilities 3](https://github.com/palikhov/palant_roll20_setup/wiki/ROLL20CON-EPIC-SCRIPTS-AND-MACROS#ogl-dungeon-master-utilities-3)
+* ### [Token Utilities]()
 * ### []()
 
 
@@ -469,15 +469,12 @@ Create Checks - creating token action "Other" which will send to chat list of al
 **API Scripts** [Token Mod](https://github.com/palikhov/palant_roll20_setup/wiki/02.-API-Scripts#tokenmod)
 ```
 &{template:npcaction} ?{Type| Healing, {{rname=Potion of Healing}} {{name=**@{Selected|character_name} is healed.**}} {{r1=[[ {@{target|Target|bar1}+2d4+2, @{target|Target|bar1|Max}d1}kl1]]}}
-
 !token-mod --set bar1_value|[[{@{target|Target|bar1}+2d4+2, @{target|Target|bar1|Max}d1}kl1]] --ids @{target|Target|token_id}  | Greater, {{rname=Greater Potion of Healing}} {{name=**@{Selected|character_name} is healed.**}} {{r1=[[ {@{target|Target|bar1}+4d4+4, @{target|Target|bar1|Max}d1}kl1]]}}
-
 !token-mod --set bar1_value|[[{@{target|Target|bar1}+4d4+4, @{target|Target|bar1|Max}d1}kl1]] --ids @{target|Target|token_id} | Superior, {{rname=Superior Potion of Healing}} {{name=**@{Selected|character_name} is healed.**}} {{r1=[[ {@{target|Target|bar1}+8d4+8, @{target|Target|bar1|Max}d1}kl1]]}}
-
 !token-mod --set bar1_value|[[{@{target|Target|bar1}+8d4+8, @{target|Target|bar1|Max}d1}kl1]] --ids @{target|Target|token_id}| Supreme, {{rname=Supreme Potion of Healing}} {{name=**@{Selected|character_name} is healed.**}} {{r1=[[ {@{target|Target|bar1}+10d4+20, @{target|Target|bar1|Max}d1}kl1]]}}
-
 !token-mod --set bar1_value|[[{@{target|Target|bar1}+10d4+20, @{target|Target|bar1|Max}d1}kl1]] --ids @{target|Target|token_id}}
 ```
+
 ### 🛠️Base-menu
 >проверить. абсолютно не уверен что работает так как я ожидаю
 **Description** Настройка токена
