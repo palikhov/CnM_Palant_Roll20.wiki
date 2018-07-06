@@ -94,4 +94,4 @@
 [poltergeisha github](https://github.com/poltergeisha)
 
 
-надо бы переехать на https://github.com/mmistakes/minimal-mistakes 
+надо бы переехать на https://torchpad.com/workspace/wikis/avpalikhov/pages
