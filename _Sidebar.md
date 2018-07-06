@@ -26,8 +26,8 @@
 ***
 
 ## ❌Организация кампании с использованием листа персонажа 5e OGL Roll20
-### [Руководство ДМа](https://github.com/palikhov/palant_roll20_setup/wiki/07.-Пошаговое-руководство-для-ДМ-а-по-настройке-ROLL20-(5e-OGL-Roll20))
-### [Руководство для игрока](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL)
+### [Руководство ДМа](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-ДМа-по-использованию-ROLL20-OGL)
+### [Руководство для игрока](https://github.com/palikhov/palant_roll20_setup/wiki/Руководство-для-игроков-OGL)
 
 ***
 
