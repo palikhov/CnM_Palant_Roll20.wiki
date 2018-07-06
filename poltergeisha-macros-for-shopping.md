@@ -1,5 +1,7 @@
 You can find my rules here: https://docs.google.com/document/d/1fmjkjCjPFb0n6jLsVZ7xyEPHFL6r-VD9jwZMlRBr83s/edit?usp=sharing
 
+https://gist.github.com/poltergeisha/41fb953a21c32323b66f6beb0bce2c21
+
 To use these macros, it is best to make a character sheet called "Party Sheet" and give all the players access to it. Put these macros
 in the sheet as Abilities (which are like sheet-specific macros.) When your players want to shop, they can just open up the Attributes tab
 of the Party Sheet to access the macros, or start typing %shopping in chat to bring up the menu.
