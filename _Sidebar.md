@@ -1,3 +1,7 @@
+## В ВИДУ ПИЗДЕЦА С ССЫЛКАМИ - ВСЕ ВОПРОСЫ ЧЕРЕЗ [ДИСКОРД](https://discord.gg/dqcaC9)
+
+
+***
 ### [ГЛАВНАЯ](https://github.com/palikhov/palant_roll20_setup/wiki)
 ***
 ### [DONATE](https://github.com/palikhov/palant_roll20_setup/wiki/Donate)
@@ -64,8 +68,4 @@
 
 
 ***
-## 🚫ENGLISH VERSION
-
-### 🚫[DM's Guide OGL](https://github.com/palikhov/palant_roll20_setup/wiki/5eOGL-DM-Info---English)
-
-### 🚫[Player's Guide OGL](https://github.com/palikhov/palant_roll20_setup/wiki/5eOGL-Player-Info---English)
+## В ВИДУ ПИЗДЕЦА С ССЫЛКАМИ - ВСЕ ВОПРОСЫ ЧЕРЕЗ [ДИСКОРД](https://discord.gg/dqcaC9)
