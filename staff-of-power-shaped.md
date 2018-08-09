@@ -22,7 +22,7 @@ WOF-SOP
 ```
 @{Theren Nailo|output_option} &{template:5e-shaped} {{character_name=@{Theren Nailo|character_name}}} @{Theren Nailo|show_character_name} {{title=Wall of Force}} @{Theren Nailo|attacher_spell} @{Theren Nailo|attacher_spell_level_5} {{spell_level=^{5TH_LEVEL}}} {{school=^{EVOCATION}}}  {{range=120 feet}} {{duration=^{CONCENTRATION_UP_TO_10_MINUTES}}} @{Theren Nailo|hide_gm_info} {{@{Theren Nailo|shaped_d20}=1}} {{content=An invisible wall of force springs into existence at a point you choose within range. The wall appears in any orientation you choose, as a horizontal or vertical barrier or at an angle. It can be free floating or resting on a solid surface. You can form it into a hemispherical dome or a sphere with a radius of up to 10 feet, or you can shape a flat surface made up of ten 10-foot-by-10-foot panels. Each panel must be contiguous with another panel. In any form, the wall is 1/4 inch thick. It lasts for the duration. If the wall cuts through a creature’s space when it appears, the creature is pushed to one side of the wall (your choice which side).
 Nothing can physically pass through the wall. It is immune to all damage and can’t be dispelled by *dispel magic*. A disintegrate spell destroys the wall instantly, however. The wall also extends into the Ethereal Plane, blocking ethereal travel through the wall.}} 
-```\
+```
 ROE-SOP
 ```
 @{Theren Nailo|output_option} &{template:5e-shaped} {{character_name=@{Theren Nailo|character_name}}} @{Theren Nailo|show_character_name} {{title=Ray of Enfeeblement}} @{Theren Nailo|attacher_spell} @{Theren Nailo|attacher_spell_level_2} {{spell_level=^{2ND_LEVEL}}} {{school=^{NECROMANCY}}}  {{range=60 feet}} {{duration=^{CONCENTRATION_UP_TO_1_MINUTE}}} @{Theren Nailo|hide_gm_info} {{@{Theren Nailo|shaped_d20}=1}} {{content=A black beam of enervating energy springs from your finger toward a creature within range. Make a ranged spell attack against the target. On a hit, the target deals only half damage with weapon attacks that use Strength until the spell ends.
@@ -47,4 +47,10 @@ When the spell ends, the target floats gently to the ground if it is still aloft
 item use
 ```
 @{Theren Nailo|output_option} &{template:5e-shaped} {{character_name=@{Theren Nailo|character_name}}} @{Theren Nailo|show_character_name} {{title=Keoghtom’s Ointment}} {{utility=1}}  @{Theren Nailo|attacher_utility} @{Theren Nailo|hide_gm_info} {{@{Theren Nailo|shaped_d20}=1}} {{uses=5}} {{per_use=1}} {{repeating_item=repeating_utility_-lj3qd4xhed87fxbipxi}} {{heal=[[2d8[лечение] + 2[бонус]]]}} {{content=The creature that receives it regains 2d8+2 hit points, ceases to be poisoned, and is cured of any disease.}} 
+```
+ability use
+```
+@{Theren Nailo|output_option} &{template:5e-shaped} {{character_name=@{Theren Nailo|character_name}}} @{Theren Nailo|show_character_name} {{title=Lay on Hands}} {{classfeature=1}} @{Theren Nailo|hide_gm_info} {{uses=30}} {{uses_max=30}} {{per_use=?{Heal Bonus Amount|}}} {{repeating_item=repeating_classfeature_-l-g5vgwuyqijzy-ttzf}} {{recharge=LONG_REST}} {{heal=[[?{Heal Bonus Amount|}[запрос]]]}} {{content=Your blessed touch can heal wounds. As an action, you can touch a creature to restore a number of hit points to that creature.
+Alternatively, you can expend 5 hit points from your pool of healing to cure the target of one disease or neutralize one poison affecting it. You can cure multiple diseases and neutralize multiple poisons with a single use of Lay on Hands, expending hit points separately for each one.
+This feature has no effect on undead and constructs.}} 
 ```
