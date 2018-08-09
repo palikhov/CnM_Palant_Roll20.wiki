@@ -43,3 +43,8 @@ LEV-SOP
 The target can move only by pushing or pulling against a fixed object or surface within reach (such as a wall or a ceiling), which allows it to move as if it were climbing. You can change the target’s altitude by up to 20 feet in either direction on your turn. If you are the target, you can move up or down as part of your move. Otherwise, you can use your action to move the target, which must remain within the spell’s range.
 When the spell ends, the target floats gently to the ground if it is still aloft.}} {{saving_throw_vs_ability=CONSTITUTION}} {{saving_throw_dc=20}} 
 ```
+
+item use
+```
+@{Theren Nailo|output_option} &{template:5e-shaped} {{character_name=@{Theren Nailo|character_name}}} @{Theren Nailo|show_character_name} {{title=Keoghtom’s Ointment}} {{utility=1}}  @{Theren Nailo|attacher_utility} @{Theren Nailo|hide_gm_info} {{@{Theren Nailo|shaped_d20}=1}} {{uses=5}} {{per_use=1}} {{repeating_item=repeating_utility_-lj3qd4xhed87fxbipxi}} {{heal=[[2d8[лечение] + 2[бонус]]]}} {{content=The creature that receives it regains 2d8+2 hit points, ceases to be poisoned, and is cured of any disease.}} 
+```
