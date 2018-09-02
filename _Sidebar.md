@@ -4,7 +4,7 @@
 ***
 ### [ГЛАВНАЯ](https://github.com/palikhov/palant_roll20_setup/wiki)
 ***
-### [DONATE](/Donate)
+### [DONATE](https://github.com/palikhov/palant_roll20_setup/wiki/Donate)
 ***
 ### [С чего начать](https://github.com/palikhov/palant_roll20_setup/wiki/Краткий-путеводитель)
 ***
