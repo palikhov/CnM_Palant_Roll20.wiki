@@ -1,51 +1,59 @@
-**[Кратко о нюансах Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%9A%D1%80%D0%B0%D1%82%D0%BA%D0%BE-%D0%BE-%D0%BD%D1%8E%D0%B0%D0%BD%D1%81%D0%B0%D1%85-roll20)**
-
-* [Общий вид](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%9E%D0%B1%D1%89%D0%B8%D0%B9-%D0%B2%D0%B8%D0%B4)
-
-* [Включение панели макросов и просмотр доступных макросов](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%92%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-%D0%B8-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BD%D1%8B%D1%85-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2)
-
-* [Компендиум](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%9A%D0%BE%D0%BC%D0%BF%D0%B5%D0%BD%D0%B4%D0%B8%D1%83%D0%BC)
-
-* [Чат, как его вынести в отдельное окно](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%A7%D0%B0%D1%82-%D0%BA%D0%B0%D0%BA-%D0%B5%D0%B3%D0%BE-%D0%B2%D1%8B%D0%BD%D0%B5%D1%81%D1%82%D0%B8-%D0%B2-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE)
-
-* [Действия токена (token actions)](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%94%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0-token-actions)
-
-* ["Бары" у токена, настройки и "статус маркеры"](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%91%D0%B0%D1%80%D1%8B-%D1%83-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B8-%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%80%D1%8B)
-
-* [Заметки](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8)
-
-* [Вынесенные в отдельные окна окна чата и заметки](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%92%D1%8B%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%BE%D0%BA%D0%BD%D0%B0-%D1%87%D0%B0%D1%82%D0%B0-%D0%B8-%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8)
-
-**[Лист персонажа для D&D5e - 5e OGL Roll20](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%9B%D0%B8%D1%81%D1%82-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0-%D0%B4%D0%BB%D1%8F-dd5e---5e-ogl-roll20)**
-
-* [5e OGL ROLL20 Templates](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#5e-ogl-roll20-templates)
-
-* [Как настроить использование зарядов для расходуемых предметов?](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%9A%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D1%80%D1%8F%D0%B4%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D1%85-%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%BE%D0%B2)
-
-* [Как настроить автоматическое использование слотов заклинаний?](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%9A%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%BB%D0%BE%D1%82%D0%BE%D0%B2-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D0%B9)
-
-* [Mods](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#mods-in-inventory-section)
-
-
-[Шаблон для макросов атак](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-%D0%B0%D1%82%D0%B0%D0%BA)
-
-* [Индивидуальная атака](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B0%D1%82%D0%B0%D0%BA%D0%B0)
-
-* [Меню атак](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%9C%D0%B5%D0%BD%D1%8E-%D0%B0%D1%82%D0%B0%D0%BA)
-
-[Шаблон для макросов заклинаний](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D0%B9)
-
-* [Шаблон для книги заклинаний](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D0%B9)
-
-[Настройка магических предметов в листе персонажа](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D0%BB%D0%B8%D1%81%D1%82%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B0)
-
-* [Staff of Power](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#staff-of-power-%D0%B8-%D0%B5%D0%B3%D0%BE-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F)
-
-**ДОПОЛНЕНИЕ**
-
-[Полезные ссылки](https://github.com/palikhov/palant_roll20_setup/wiki/06.-Руководство-для-игроков-OGL#%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8)
-***
-
+**[Table of Contents](http://tableofcontent.eu)**
+<!-- Table of contents generated generated by http://tableofcontent.eu -->
+  - [Кратко о нюансах Roll20](#roll20)
+    - [Общий вид](#)
+    - [Включение панели макросов и просмотр доступных макросов](#)
+    - [Компендиум](#)
+    - [Чат, как его вынести в отдельное окно](#)
+    - [Действия токена (token actions)](#token-actions)
+    - ["Бары" у токена, настройки и "статус маркеры"](#)
+    - [Заметки](#)
+    - [Вынесенные в отдельные окна окна чата и заметки](#)
+    - [Экспорт и импорт персонажей между кампаниями](#)
+      - [Ограниченный доступ к Хранилищу - Limited Vault Access.](#limited-vault-access)
+      - [Полный доступ к Хранилищу персонажей - All Access Vault.](#all-access-vault)
+      - [Хранилище персонажей](#)
+  - [Лист персонажа для D&D5e - 5e OGL Roll20](#dd5e-5e-ogl-roll20)
+  - [5e OGL ROLL20 Templates](#5e-ogl-roll20-templates)
+    - [Описание](#)
+    - [Simple](#simple)
+    - [Attack](#attack)
+    - [Damage](#damage)
+    - [Attack & Damage](#attack-damage)
+    - [Spell](#spell)
+    - [NPC Action](#npc-action)
+    - [NPC Attack](#npc-attack)
+    - [NPC Damage](#npc-damage)
+  - [Скрипты](#)
+  - [Макросы](#)
+    - [Макросы для игроков](#)
+    - [Макросы для мастеров](#)
+  - [Как настроить использование зарядов для расходуемых предметов?](#)
+  - [Как настроить автоматическое использование слотов заклинаний?](#)
+  - [Описание используемых игроками функций и макросов](#)
+    - [PCUtilities](#pcutilities)
+    - [Общие макросы](#)
+    - [Шаблон для макросов атак](#)
+      - [Индивидуальная атака](#)
+      - [Меню атак](#)
+    - [Шаблон для макросов заклинаний](#)
+      - [Шаблон для книги заклинаний](#)
+  - [Настройка магических предметов в листе персонажа](#)
+    - [Staff of Power и его заклинания](#staff-of-power)
+  - [MODS in inventory section](#mods-in-inventory-section)
+    - [General](#general)
+    - [Item Type](#item-type)
+    - [Armor](#armor)
+    - [ac](#ac)
+    - [Spells](#spells)
+    - [Stats](#stats)
+    - [Saving Throws](#saving-throws)
+    - [Skills](#skills)
+    - [Attacks](#attacks)
+  - [USER CREATED MACROS](#user-created-macros)
+    - [](#)
+- [Документация по 5eOGL Roll20 Character Sheet](#5eogl-roll20-character-sheet)
+- [Дополнительные ссылки](#)
 ## Кратко о нюансах Roll20
 
 ### Общий вид 
