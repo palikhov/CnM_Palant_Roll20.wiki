@@ -1,10 +1,10 @@
-## В ВИДУ ПИЗДЕЦА С ССЫЛКАМИ - ВСЕ ВОПРОСЫ ЧЕРЕЗ [ДИСКОРД](https://discord.gg/dqcaC9)
+## В ДАННЫЙ МОМЕНТ - НЕОБХОДИМО ПРИВЕСТИ В ПОРЯДОК ССЫЛКИ. ПОЭТОМУ ИЩИТЕ ИНФОРМАЦИЮ В СТРАНИЦАХ WIKI
 
 
 ***
 ### [ГЛАВНАЯ](https://github.com/palikhov/palant_roll20_setup/wiki)
 ***
-### [DONATE](https://github.com/palikhov/palant_roll20_setup/wiki/Donate)
+### [DONATE](/Donate)
 ***
 ### [С чего начать](https://github.com/palikhov/palant_roll20_setup/wiki/Краткий-путеводитель)
 ***
