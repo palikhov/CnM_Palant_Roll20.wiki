@@ -1,13 +1,1 @@
-
-> ## Внимание! В виду проблем с перекрестными ссылками - все ссылки могут быть не рабочими. Если ссылка никуда не переводит - пишите мне.
-
-> ## Понемногу буду переносить переделанные статьи на https://palikhov.github.io/
-
-***
-# Обзор 
-
->Это небольшая вики по организации игр по D&D 5e с использованием Roll20 как основного VTT (Virtual TableTop)
-
-***
-
-[Шаблоны бросков - Roll templates](https://github.com/palikhov/palant_roll20_setup/wiki/Roll-templates) - описывает что такое шаблоны бросков в Roll20 и зачем их использовать.
+[NEW VERSION OF PALANT'S ROLL20 GUIDE](https://palant.gitbook.io/palant-roll20-guide/)
