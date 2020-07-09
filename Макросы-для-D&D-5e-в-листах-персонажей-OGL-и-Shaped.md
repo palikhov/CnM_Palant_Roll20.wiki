@@ -1,4 +1,0 @@
-# OGL
-
-## Shaped
-
