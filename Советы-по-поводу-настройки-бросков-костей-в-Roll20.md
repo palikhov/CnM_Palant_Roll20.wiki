@@ -32,5 +32,4 @@
 <pre>
 [[({0,floor(1-abs(x-A))}dl1)*(T-F) +F]]
 </pre>
-
-Now for some identities: "x less than A" is the inverse of "x greater than or equal to A," so the conditional can be written as "x greater than or equal to A, then F; else T" using the formulas above. Similarly with "x less than or equal to A" and "x greater than A," as well as with "x not equal to A" and "x equal to A."
+Теперь о некоторых тождествах: "x меньше A" является обратной величиной по отношению к "x больше или равно A", поэтому условие можно записать как "x больше или равно A, тогда F; иначе T", используя формулы выше. Аналогично с "x меньше или равно A" и "x больше A", а также с "x не равно A" и "x равно A".
