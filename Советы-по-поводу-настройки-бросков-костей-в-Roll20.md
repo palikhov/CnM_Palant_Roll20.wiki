@@ -1,9 +1,9 @@
-Conditional Statements (Math Only) Using the multiplicative properties of 0(absorption) and 1(identity) you can write conditional statements for integer values(and to some extent floating point values too)
-An example of this is the formula "if x greater than or equal to A, then T; else F," where T and F are some values.
-If x or A are dice rolls, surround them with [[]] inside these formulas.
-This can be written as a macro with
+Условные утверждения (только математика) Используя мультипликативные свойства 0 (поглощение) и 1 (тождество), вы можете писать условные утверждения для целых значений (и в некоторой степени для значений с плавающей точкой).
+Примером может служить формула "если x больше или равно A, то T; иначе F", где T и F - некоторые значения.
+Если x или A - это броски костей, окружите их [[]] внутри этих формул.
+Это можно записать в виде макроса с
 <pre>
-[[{{x,something-less-than-A}>A}*(T-F) + F]]
+[[{{x,что-то-меньшеn-A}>A}*(T-F) + F]]
 </pre>
 Example 1:
 <pre>
@@ -13,18 +13,20 @@ Example 2:
 <pre>
 [[{{[[1d4]],0}>2}*(4) + 3]]
 </pre>
-The above examples will multiply (4) with however many times the statement '{X}>2' was true and add +3 to the result. 
-For example 1 that is true 1 time, since 3 > 2, but 0 < 2. This will result in 1*4+3 = 7.
-For example 2 that is true 0-1 time, depending on the result of the 1d4. This will result in either 0*4+3=3 or 1*4+3=7. 
+В приведенных выше примерах мы умножим (4) на то, сколько раз утверждение '{X}>2' было истинным, и прибавим к результату +3. 
+Для примера 1 это верно 1 раз, так как 3 > 2, но 0 < 2. В результате получится 1*4+3 = 7.
+Для примера 2, который верен 0-1 раз, в зависимости от результата 1d4. В результате получится либо 0*4+3=3, либо 1*4+3=7. 
 
-Similarly, "x greater than A, then T; else F" is written
+Аналогично, "x больше A, тогда T; иначе F" записывается так
+
+
 <pre>
-[[{{x,something-less-than-A}>[[A+1]]}*(T-F) + F]]
+[[{{x,что-то-меньшеn-A}>[[A+1]]}*(T-F) + F]]
 </pre>
 (Assuming A is an integer)<br>
-Alternatively, you can multiply one minus the (x==A) check below with the (x>=A) check above, like so:
+В качестве альтернативы можно умножить один минус проверки (x==A) ниже на проверку (x>=A) выше, например, так:
 <pre>
-[[({{x,something-less-than-A}>A})*(1-{0,floor(1-abs(x-A))}dl1)*(T-F)+F]]
+[[({{x,что-то-меньшеn-A}>A})*(1-{0,floor(1-abs(x-A))}dl1)*(T-F)+F]]
 </pre>
 "x equals A" is simpler.
 <pre>
